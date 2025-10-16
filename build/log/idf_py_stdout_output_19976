@@ -1,0 +1,384 @@
+J��ѹesp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp3�ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF GIT-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Oct 15 2025 11:52:58[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (35) boot: chip revision: v1.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=284a8h (165032) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=000384d0 vaddr=3ff80000 size=00004h (     4) load[0m
+[0;32mI (161) esp_image: segment 2: paddr=000384dc vaddr=3ffb0000 size=03f68h ( 16232) load[0m
+[0;32mI (173) esp_image: segment 3: paddr=0003c44c vaddr=40080000 size=03bcch ( 15308) load[0m
+[0;32mI (181) esp_image: segment 4: paddr=00040020 vaddr=400d0020 size=a7760h (685920) map[0m
+[0;32mI (419) esp_image: segment 5: paddr=000e7788 vaddr=40083bcc size=14c80h ( 85120) load[0m
+[0;32mI (464) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (465) boot: Disabling RNG early entropy source...[0m
+[0;32mI (477) cpu_start: Multicore app[0m
+[0;32mI (485) cpu_start: Pro cpu start user code[0m
+[0;32mI (485) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (485) app_init: Application information:[0m
+[0;32mI (488) app_init: Project name:     app-template[0m
+[0;32mI (493) app_init: App version:      1[0m
+[0;32mI (498) app_init: Compile time:     Oct 15 2025 11:52:49[0m
+[0;32mI (504) app_init: ELF file SHA256:  e83ecedb7...[0m
+[0;32mI (509) app_init: ESP-IDF:          GIT-NOTFOUND[0m
+[0;32mI (514) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (519) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (524) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (529) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (542) heap_init: At 3FFB87C8 len 00027838 (158 KiB): DRAM[0m
+[0;32mI (548) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (555) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (561) heap_init: At 4009884C len 000077B4 (29 KiB): IRAM[0m
+[0;32mI (569) spi_flash: detected chip: generic[0m
+[0;32mI (572) spi_flash: flash io: dio[0m
+[0;33mW (576) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (587) main_task: Started on CPU0[0m
+[0;32mI (597) main_task: Calling app_main()[0m
+[0;32mI (637) wifi:wifi driver task: 3ffc0774, prio:23, stack:6656, core=0[0m
+[0;32mI (647) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (647) wifi:wifi certification version: v7.0[0m
+[0;32mI (647) wifi:config NVS flash: enabled[0m
+[0;32mI (647) wifi:config nano formating: disabled[0m
+[0;32mI (657) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (657) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (667) wifi:Init management short buffer num: 32[0m
+[0;32mI (667) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (677) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (677) wifi:Init static rx buffer num: 10[0m
+[0;32mI (677) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (687) wifi_init: rx ba win: 6[0m
+[0;32mI (687) wifi_init: accept mbox: 6[0m
+[0;32mI (687) wifi_init: tcpip mbox: 32[0m
+[0;32mI (697) wifi_init: udp mbox: 6[0m
+[0;32mI (697) wifi_init: tcp mbox: 6[0m
+[0;32mI (707) wifi_init: tcp tx win: 5760[0m
+[0;32mI (707) wifi_init: tcp rx win: 5760[0m
+[0;32mI (707) wifi_init: tcp mss: 1440[0m
+[0;32mI (717) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (717) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (727) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (807) wifi:mode : sta (24:0a:c4:5f:da:64)[0m
+[0;32mI (807) wifi:enable tsf[0m
+[0;32mI (817) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (817) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (827) wifi:state: auth -> init (0x1c0)[0m
+[0;32mI (847) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;31mE (15807) APP: No se obtuvo IP en 15s[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x400d8cbd
+file: "./main/main.c" line 430
+func: app_main
+expression: connect_wifi()
+
+abort() was called at PC 0x4008a6df on core 0
+
+
+Backtrace: 0x40081b5a:0x3ffba9b0 0x4008a6e9:0x3ffba9d0 0x400924e5:0x3ffba9f0 0x4008a6df:0x3ffbaa60 0x400d8cbd:0x3ffbaa90 0x401756e7:0x3ffbaac0 0x4008b235:0x3ffbaaf0
+
+
+
+
+ELF file SHA256: e83ecedb7
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF GIT-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Oct 15 2025 11:52:58[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=284a8h (165032) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=000384d0 vaddr=3ff80000 size=00004h (     4) load[0m
+[0;32mI (161) esp_image: segment 2: paddr=000384dc vaddr=3ffb0000 size=03f68h ( 16232) load[0m
+[0;32mI (173) esp_image: segment 3: paddr=0003c44c vaddr=40080000 size=03bcch ( 15308) load[0m
+[0;32mI (182) esp_image: segment 4: paddr=00040020 vaddr=400d0020 size=a7760h (685920) map[0m
+[0;32mI (419) esp_image: segment 5: paddr=000e7788 vaddr=40083bcc size=14c80h ( 85120) load[0m
+[0;32mI (465) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (465) boot: Disabling RNG early entropy source...[0m
+[0;32mI (477) cpu_start: Multicore app[0m
+[0;32mI (485) cpu_start: Pro cpu start user code[0m
+[0;32mI (485) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (485) app_init: Application information:[0m
+[0;32mI (488) app_init: Project name:     app-template[0m
+[0;32mI (493) app_init: App version:      1[0m
+[0;32mI (498) app_init: Compile time:     Oct 15 2025 11:52:49[0m
+[0;32mI (504) app_init: ELF file SHA256:  e83ecedb7...[0m
+[0;32mI (509) app_init: ESP-IDF:          GIT-NOTFOUND[0m
+[0;32mI (514) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (519) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (524) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (529) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (542) heap_init: At 3FFB87C8 len 00027838 (158 KiB): DRAM[0m
+[0;32mI (548) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (555) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (561) heap_init: At 4009884C len 000077B4 (29 KiB): IRAM[0m
+[0;32mI (569) spi_flash: detected chip: generic[0m
+[0;32mI (572) spi_flash: flash io: dio[0m
+[0;33mW (576) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (588) main_task: Started on CPU0[0m
+[0;32mI (598) main_task: Calling app_main()[0m
+[0;32mI (638) wifi:wifi driver task: 3ffc0774, prio:23, stack:6656, core=0[0m
+[0;32mI (648) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (648) wifi:wifi certification version: v7.0[0m
+[0;32mI (648) wifi:config NVS flash: enabled[0m
+[0;32mI (648) wifi:config nano formating: disabled[0m
+[0;32mI (658) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (658) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (668) wifi:Init management short buffer num: 32[0m
+[0;32mI (668) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (678) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (678) wifi:Init static rx buffer num: 10[0m
+[0;32mI (678) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (688) wifi_init: rx ba win: 6[0m
+[0;32mI (688) wifi_init: accept mbox: 6[0m
+[0;32mI (688) wifi_init: tcpip mbox: 32[0m
+[0;32mI (698) wifi_init: udp mbox: 6[0m
+[0;32mI (698) wifi_init: tcp mbox: 6[0m
+[0;32mI (708) wifi_init: tcp tx win: 5760[0m
+[0;32mI (708) wifi_init: tcp rx win: 5760[0m
+[0;32mI (708) wifi_init: tcp mss: 1440[0m
+[0;32mI (718) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (718) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (728) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+I (808) wifi:mode : sta (24:0a:c4:5f:da:64)
+[0;32mI (808) wifi:enable tsf[0m
+[0;32mI (818) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (818) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (838) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (878) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (898) wifi:connected with HONOR Magic7 Pro, aid = 2, channel 11, BW20, bssid = 0a:d2:3f:c8:f5:c8[0m
+[0;32mI (898) wifi:security: WPA2-PSK, phy: bgn, rssi: -52[0m
+[0;32mI (908) wifi:pm start, type: 1[0m
+
+[0;32mI (908) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (928) wifi:<ba-add>idx:0 (ifx:0, 0a:d2:3f:c8:f5:c8), tid:0, ssn:0, winSize:64[0m
+[0;32mI (988) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (988) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (1918) esp_netif_handlers: sta ip: 10.40.234.143, mask: 255.255.255.0, gw: 10.40.234.114[0m
+[0;32mI (1918) APP: Wi-Fi conectado y con IP[0m
+[0;32mI (1918) I2C: Escaneando bus I2C...[0m
+[0;31mE (1948) BME680: bme68x_init err=-2[0m
+[0;32mI (1948) APP: ADC calibrado OK[0m
+[0;32mI (1958) APP: raw=2398 mv=2074 R=5911Ω lux=144.2[0m
+[0;32mI (1958) main_task: Returned from app_main()[0m
+[0;32mI (2258) APP: raw=2480 mv=2140 R=5421Ω lux=160.8[0m
+[0;32mI (2558) APP: raw=2400 mv=2076 R=5896Ω lux=144.7[0m
+[0;32mI (2858) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (3158) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (3458) APP: raw=2326 mv=2016 R=6369Ω lux=131.4[0m
+[0;32mI (3468) TB_HTTP: status=200 len=0[0m
+[0;32mI (3758) APP: raw=2394 mv=2071 R=5934Ω lux=143.5[0m
+[0;32mI (4058) APP: raw=2449 mv=2115 R=5603Ω lux=154.2[0m
+[0;32mI (4358) APP: raw=2389 mv=2067 R=5965Ω lux=142.6[0m
+[0;32mI (4658) APP: raw=2498 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (4958) APP: raw=2431 mv=2100 R=5714Ω lux=150.5[0m
+[0;32mI (5258) APP: raw=2479 mv=2139 R=5428Ω lux=160.5[0m
+[0;32mI (5558) APP: raw=2498 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (5858) APP: raw=2390 mv=2067 R=5965Ω lux=142.6[0m
+[0;32mI (6158) APP: raw=2399 mv=2075 R=5904Ω lux=144.5[0m
+[0;32mI (6458) APP: raw=2409 mv=2083 R=5843Ω lux=146.4[0m
+[0;32mI (6758) APP: raw=2437 mv=2105 R=5677Ω lux=151.7[0m
+[0;32mI (7058) APP: raw=2490 mv=2148 R=5363Ω lux=162.9[0m
+[0;32mI (7358) APP: raw=2402 mv=2077 R=5888Ω lux=145.0[0m
+[0;32mI (7658) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (7958) APP: raw=2403 mv=2078 R=5881Ω lux=145.2[0m
+[0;32mI (8258) APP: raw=2442 mv=2109 R=5647Ω lux=152.7[0m
+[0;32mI (8558) APP: raw=2510 mv=2164 R=5250Ω lux=167.3[0m
+[0;32mI (8858) APP: raw=2415 mv=2088 R=5805Ω lux=147.6[0m
+[0;32mI (9088) TB_HTTP: status=200 len=0[0m
+[0;32mI (9158) APP: raw=2397 mv=2073 R=5919Ω lux=144.0[0m
+[0;32mI (9458) APP: raw=2383 mv=2062 R=6004Ω lux=141.5[0m
+[0;32mI (9758) APP: raw=2452 mv=2117 R=5588Ω lux=154.8[0m
+[0;32mI (10058) APP: raw=2466 mv=2129 R=5500Ω lux=157.8[0m
+[0;32mI (10358) APP: raw=2434 mv=2103 R=5692Ω lux=151.2[0m
+[0;32mI (10658) APP: raw=2447 mv=2113 R=5618Ω lux=153.7[0m
+[0;32mI (10958) APP: raw=2415 mv=2088 R=5805Ω lux=147.6[0m
+[0;32mI (11258) APP: raw=2405 mv=2080 R=5865Ω lux=145.7[0m
+[0;32mI (11558) APP: raw=2451 mv=2117 R=5588Ω lux=154.8[0m
+[0;32mI (11858) APP: raw=2481 mv=2141 R=5413Ω lux=161.0[0m
+[0;32mI (12158) APP: raw=2467 mv=2129 R=5500Ω lux=157.8[0m
+[0;32mI (12458) APP: raw=2435 mv=2104 R=5684Ω lux=151.5[0m
+[0;32mI (12758) APP: raw=2404 mv=2079 R=5873Ω lux=145.4[0m
+[0;32mI (13058) APP: raw=2384 mv=2063 R=5996Ω lux=141.7[0m
+[0;32mI (13358) APP: raw=2474 mv=2135 R=5457Ω lux=159.4[0m
+[0;32mI (13658) APP: raw=2434 mv=2103 R=5692Ω lux=151.2[0m
+[0;32mI (13958) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;32mI (14258) APP: raw=2384 mv=2063 R=5996Ω lux=141.7[0m
+[0;32mI (14558) APP: raw=2425 mv=2096 R=5744Ω lux=149.5[0m
+[0;32mI (14818) TB_HTTP: status=200 len=0[0m
+[0;32mI (14858) APP: raw=2400 mv=2076 R=5896Ω lux=144.7[0m
+[0;32mI (15158) APP: raw=2432 mv=2101 R=5707Ω lux=150.7[0m
+[0;32mI (15458) APP: raw=2454 mv=2119 R=5573Ω lux=155.3[0m
+[0;32mI (15758) APP: raw=2421 mv=2092 R=5774Ω lux=148.5[0m
+[0;32mI (16058) APP: raw=2502 mv=2158 R=5292Ω lux=165.7[0m
+[0;32mI (16358) APP: raw=2385 mv=2063 R=5996Ω lux=141.7[0m
+[0;32mI (16658) APP: raw=2454 mv=2119 R=5573Ω lux=155.3[0m
+[0;32mI (16958) APP: raw=2439 mv=2107 R=5662Ω lux=152.2[0m
+[0;32mI (17258) APP: raw=2422 mv=2093 R=5767Ω lux=148.8[0m
+[0;32mI (17558) APP: raw=2419 mv=2091 R=5782Ω lux=148.3[0m
+[0;32mI (17858) APP: raw=2468 mv=2130 R=5493Ω lux=158.1[0m
+[0;32mI (18158) APP: raw=2424 mv=2095 R=5752Ω lux=149.3[0m
+[0;32mI (18458) APP: raw=2492 mv=2150 R=5349Ω lux=163.5[0m
+[0;32mI (18758) APP: raw=2464 mv=2127 R=5515Ω lux=157.3[0m
+[0;32mI (19058) APP: raw=2398 mv=2074 R=5911Ω lux=144.2[0m
+[0;32mI (19358) APP: raw=2485 mv=2144 R=5392Ω lux=161.8[0m
+[0;32mI (19658) APP: raw=2449 mv=2115 R=5603Ω lux=154.2[0m
+[0;32mI (19958) APP: raw=2493 mv=2150 R=5349Ω lux=163.5[0m
+[0;32mI (20258) APP: raw=2428 mv=2098 R=5729Ω lux=150.0[0m
+[0;32mI (20558) TB_HTTP: status=200 len=0[0m
+[0;32mI (20558) APP: raw=2479 mv=2139 R=5428Ω lux=160.5[0m
+[0;32mI (20858) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (21158) APP: raw=2483 mv=2142 R=5406Ω lux=161.3[0m
+[0;32mI (21458) APP: raw=2384 mv=2063 R=5996Ω lux=141.7[0m
+[0;32mI (21758) APP: raw=2431 mv=2100 R=5714Ω lux=150.5[0m
+[0;32mI (22058) APP: raw=2430 mv=2100 R=5714Ω lux=150.5[0m
+[0;32mI (22358) APP: raw=2432 mv=2101 R=5707Ω lux=150.7[0m
+[0;32mI (22658) APP: raw=2401 mv=2076 R=5896Ω lux=144.7[0m
+[0;32mI (22958) APP: raw=2480 mv=2140 R=5421Ω lux=160.8[0m
+[0;32mI (23258) APP: raw=2512 mv=2166 R=5235Ω lux=167.9[0m
+[0;32mI (23558) APP: raw=2471 mv=2133 R=5471Ω lux=158.9[0m
+[0;32mI (23858) APP: raw=2429 mv=2099 R=5722Ω lux=150.2[0m
+[0;32mI (24158) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (24458) APP: raw=2387 mv=2065 R=5981Ω lux=142.2[0m
+[0;32mI (24758) APP: raw=2449 mv=2115 R=5603Ω lux=154.2[0m
+[0;32mI (25058) APP: raw=2416 mv=2088 R=5805Ω lux=147.6[0m
+[0;32mI (25358) APP: raw=2487 mv=2146 R=5377Ω lux=162.4[0m
+[0;32mI (25658) APP: raw=2517 mv=2170 R=5207Ω lux=169.0[0m
+[0;32mI (25958) APP: raw=2455 mv=2120 R=5566Ω lux=155.5[0m
+[0;32mI (26258) APP: raw=2434 mv=2103 R=5692Ω lux=151.2[0m
+[0;32mI (26498) TB_HTTP: status=200 len=0[0m
+[0;32mI (26558) APP: raw=2443 mv=2110 R=5640Ω lux=153.0[0m
+[0;32mI (26858) APP: raw=2480 mv=2140 R=5421Ω lux=160.8[0m
+[0;32mI (27158) APP: raw=2381 mv=2060 R=6019Ω lux=141.0[0m
+[0;32mI (27458) APP: raw=2507 mv=2162 R=5264Ω lux=166.8[0m
+[0;32mI (27758) APP: raw=2459 mv=2123 R=5544Ω lux=156.3[0m
+[0;32mI (28058) APP: raw=2514 mv=2167 R=5228Ω lux=168.2[0m
+[0;32mI (28358) APP: raw=2478 mv=2138 R=5435Ω lux=160.2[0m
+[0;32mI (28658) APP: raw=2491 mv=2149 R=5356Ω lux=163.2[0m
+[0;32mI (28958) APP: raw=2492 mv=2150 R=5349Ω lux=163.5[0m
+[0;32mI (29258) APP: raw=2448 mv=2114 R=5610Ω lux=154.0[0m
+[0;32mI (29558) APP: raw=2419 mv=2091 R=5782Ω lux=148.3[0m
+[0;32mI (29858) APP: raw=2509 mv=2163 R=5257Ω lux=167.0[0m
+[0;32mI (30158) APP: raw=2384 mv=2063 R=5996Ω lux=141.7[0m
+[0;32mI (30458) APP: raw=2464 mv=2127 R=5515Ω lux=157.3[0m
+[0;32mI (30758) APP: raw=2448 mv=2114 R=5610Ω lux=154.0[0m
+[0;32mI (31058) APP: raw=2475 mv=2136 R=5449Ω lux=159.7[0m
+[0;32mI (31358) APP: raw=2450 mv=2116 R=5595Ω lux=154.5[0m
+[0;32mI (31658) APP: raw=2480 mv=2140 R=5421Ω lux=160.8[0m
+[0;32mI (31958) APP: raw=2449 mv=2115 R=5603Ω lux=154.2[0m
+[0;32mI (32228) TB_HTTP: status=200 len=0[0m
+[0;32mI (32258) APP: raw=2452 mv=2117 R=5588Ω lux=154.8[0m
+[0;32mI (32558) APP: raw=2508 mv=2163 R=5257Ω lux=167.0[0m
+[0;32mI (32858) APP: raw=2391 mv=2068 R=5957Ω lux=142.9[0m
+[0;32mI (33158) APP: raw=2495 mv=2152 R=5335Ω lux=164.0[0m
+[0;32mI (33458) APP: raw=2474 mv=2135 R=5457Ω lux=159.4[0m
+[0;32mI (33758) APP: raw=2470 mv=2132 R=5478Ω lux=158.6[0m
+[0;32mI (34058) APP: raw=2439 mv=2107 R=5662Ω lux=152.2[0m
+[0;32mI (34358) APP: raw=2506 mv=2161 R=5271Ω lux=166.5[0m
+[0;32mI (34658) APP: raw=2387 mv=2065 R=5981Ω lux=142.2[0m
+[0;32mI (34958) APP: raw=2487 mv=2146 R=5377Ω lux=162.4[0m
+[0;32mI (35258) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (35558) APP: raw=2384 mv=2063 R=5996Ω lux=141.7[0m
+[0;32mI (35858) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (36158) APP: raw=2515 mv=2168 R=5221Ω lux=168.5[0m
+[0;32mI (36458) APP: raw=2510 mv=2164 R=5250Ω lux=167.3[0m
+[0;32mI (36758) APP: raw=2478 mv=2138 R=5435Ω lux=160.2[0m
+[0;32mI (37058) APP: raw=2423 mv=2094 R=5759Ω lux=149.0[0m
+[0;32mI (37358) APP: raw=2470 mv=2132 R=5478Ω lux=158.6[0m
+[0;32mI (37658) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (37958) APP: raw=2433 mv=2102 R=5699Ω lux=151.0[0m
+[0;32mI (38098) TB_HTTP: status=200 len=0[0m
+[0;32mI (38258) APP: raw=2506 mv=2161 R=5271Ω lux=166.5[0m
+[0;32mI (38558) APP: raw=2494 mv=2151 R=5342Ω lux=163.7[0m
+[0;32mI (38858) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (39158) APP: raw=2437 mv=2105 R=5677Ω lux=151.7[0m
+[0;32mI (39458) APP: raw=2509 mv=2163 R=5257Ω lux=167.0[0m
+[0;32mI (39758) APP: raw=2512 mv=2166 R=5235Ω lux=167.9[0m
+[0;32mI (40058) APP: raw=2480 mv=2140 R=5421Ω lux=160.8[0m
+[0;32mI (40358) APP: raw=2498 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (40658) APP: raw=2477 mv=2138 R=5435Ω lux=160.2[0m
+[0;32mI (40958) APP: raw=2441 mv=2109 R=5647Ω lux=152.7[0m
+[0;32mI (41258) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (41558) APP: raw=2436 mv=2105 R=5677Ω lux=151.7[0m
+[0;32mI (41858) APP: raw=2452 mv=2117 R=5588Ω lux=154.8[0m
+[0;32mI (42158) APP: raw=2498 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (42458) APP: raw=2449 mv=2115 R=5603Ω lux=154.2[0m
+[0;32mI (42758) APP: raw=2500 mv=2156 R=5306Ω lux=165.1[0m
+[0;32mI (43058) APP: raw=2434 mv=2103 R=5692Ω lux=151.2[0m
+[0;32mI (43358) APP: raw=2410 mv=2084 R=5835Ω lux=146.6[0m
+[0;32mI (43658) APP: raw=2468 mv=2130 R=5493Ω lux=158.1[0m
+[0;32mI (43918) TB_HTTP: status=200 len=0[0m
+[0;32mI (43958) APP: raw=2453 mv=2118 R=5581Ω lux=155.0[0m
+[0;32mI (44258) APP: raw=2423 mv=2094 R=5759Ω lux=149.0[0m
+[0;32mI (44558) APP: raw=2493 mv=2150 R=5349Ω lux=163.5[0m
+[0;32mI (44858) APP: raw=2491 mv=2149 R=5356Ω lux=163.2[0m
+[0;32mI (45158) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (45458) APP: raw=2488 mv=2146 R=5377Ω lux=162.4[0m
+[0;32mI (45758) APP: raw=2463 mv=2126 R=5522Ω lux=157.1[0m
+[0;32mI (46058) APP: raw=2480 mv=2140 R=5421Ω lux=160.8[0m
+[0;32mI (46358) APP: raw=2405 mv=2080 R=5865Ω lux=145.7[0m
+[0;32mI (46658) APP: raw=2510 mv=2164 R=5250Ω lux=167.3[0m
+[0;32mI (46958) APP: raw=2386 mv=2064 R=5988Ω lux=141.9[0m
+[0;32mI (47258) APP: raw=2383 mv=2062 R=6004Ω lux=141.5[0m
+[0;32mI (47558) APP: raw=2400 mv=2076 R=5896Ω lux=144.7[0m
+[0;32mI (47858) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (48158) APP: raw=2508 mv=2163 R=5257Ω lux=167.0[0m
+[0;32mI (48458) APP: raw=2438 mv=2106 R=5670Ω lux=152.0[0m
+[0;32mI (48758) APP: raw=2411 mv=2084 R=5835Ω lux=146.6[0m
+[0;32mI (49058) APP: raw=2426 mv=2096 R=5744Ω lux=149.5[0m
+[0;32mI (49358) APP: raw=2478 mv=2138 R=5435Ω lux=160.2[0m
+[0;32mI (49658) TB_HTTP: status=200 len=0[0m
+[0;32mI (49658) APP: raw=2474 mv=2135 R=5457Ω lux=159.4[0m
+[0;32mI (49958) APP: raw=2479 mv=2139 R=5428Ω lux=160.5[0m
+[0;32mI (50258) APP: raw=2475 mv=2136 R=5449Ω lux=159.7[0m
+[0;32mI (50558) APP: raw=2444 mv=2111 R=5632Ω lux=153.2[0m
+[0;32mI (50858) APP: raw=2370 mv=2051 R=6090Ω lux=139.0[0m
+[0;32mI (51158) APP: raw=2369 mv=2051 R=6090Ω lux=139.0[0m
+[0;32mI (51458) APP: raw=2469 mv=2131 R=5486Ω lux=158.4[0m
+[0;32mI (51758) APP: raw=2489 mv=2147 R=5370Ω lux=162.6[0m
+[0;32mI (52058) APP: raw=2374 mv=2055 R=6058Ω lux=139.9[0m
+[0;32mI (52358) APP: raw=2495 mv=2152 R=5335Ω lux=164.0[0m
+[0;32mI (52658) APP: raw=2478 mv=2138 R=5435Ω lux=160.2[0m
+[0;32mI (52958) APP: raw=2509 mv=2163 R=5257Ω lux=167.0[0m

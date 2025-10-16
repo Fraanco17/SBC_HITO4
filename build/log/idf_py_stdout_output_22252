@@ -1,0 +1,1335 @@
+etsi�J��ѹesp32: SPI Speed      : 40MHz[0m�ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF GIT-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Oct 15 2025 11:52:58[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=285f8h (165368) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00038620 vaddr=3ff80000 size=00004h (     4) load[0m
+[0;32mI (161) esp_image: segment 2: paddr=0003862c vaddr=3ffb0000 size=03f68h ( 16232) load[0m
+[0;32mI (173) esp_image: segment 3: paddr=0003c59c vaddr=40080000 size=03a7ch ( 14972) load[0m
+[0;32mI (181) esp_image: segment 4: paddr=00040020 vaddr=400d0020 size=a7a14h (686612) map[0m
+[0;32mI (419) esp_image: segment 5: paddr=000e7a3c vaddr=40083a7c size=14dd0h ( 85456) load[0m
+[0;32mI (465) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (465) boot: Disabling RNG early entropy source...[0m
+[0;32mI (477) cpu_start: Multicore app[0m
+[0;32mI (485) cpu_start: Pro cpu start user code[0m
+[0;32mI (486) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (486) app_init: Application information:[0m
+[0;32mI (488) app_init: Project name:     app-template[0m
+[0;32mI (494) app_init: App version:      1[0m
+[0;32mI (498) app_init: Compile time:     Oct 15 2025 11:52:49[0m
+[0;32mI (504) app_init: ELF file SHA256:  0c2300c94...[0m
+[0;32mI (509) app_init: ESP-IDF:          GIT-NOTFOUND[0m
+[0;32mI (515) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (519) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (524) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (529) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (537) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (543) heap_init: At 3FFB87E0 len 00027820 (158 KiB): DRAM[0m
+[0;32mI (549) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (555) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (562) heap_init: At 4009884C len 000077B4 (29 KiB): IRAM[0m
+[0;32mI (569) spi_flash: detected chip: generic[0m
+[0;32mI (572) spi_flash: flash io: dio[0m
+[0;33mW (576) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (588) main_task: Started on CPU0[0m
+[0;32mI (598) main_task: Calling app_main()[0m
+[0;32mI (638) wifi:wifi driver task: 3ffc0868, prio:23, stack:6656, core=0[0m
+[0;32mI (648) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (648) wifi:wifi certification version: v7.0[0m
+[0;32mI (648) wifi:config NVS flash: enabled[0m
+[0;32mI (648) wifi:config nano formating: disabled[0m
+[0;32mI (658) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (658) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (668) wifi:Init management short buffer num: 32[0m
+[0;32mI (668) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (678) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (678) wifi:Init static rx buffer num: 10[0m
+[0;32mI (678) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (688) wifi_init: rx ba win: 6[0m
+[0;32mI (688) wifi_init: accept mbox: 6[0m
+[0;32mI (688) wifi_init: tcpip mbox: 32[0m
+[0;32mI (698) wifi_init: udp mbox: 6[0m
+[0;32mI (698) wifi_init: tcp mbox: 6[0m
+[0;32mI (708) wifi_init: tcp tx win: 5760[0m
+[0;32mI (708) wifi_init: tcp rx win: 5760[0m
+[0;32mI (708) wifi_init: tcp mss: 1440[0m
+[0;32mI (718) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (718) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (728) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (808) wifi:mode : sta (24:0a:c4:5f:da:64)[0m
+[0;32mI (808) wifi:enable tsf[0m
+[0;32mI (818) wifi:new:<2,0>, old:<1,0>, ap:<255,255>, sta:<2,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (818) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (828) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (838) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (888) wifi:connected with Laurita, aid = 1, channel 2, BW20, bssid = fe:b3:bc:f8:b5:8d[0m
+[0;32mI (888) wifi:security: WPA2-PSK, phy: bgn, rssi: -50[0m
+[0;32mI (888) wifi:pm start, type: 1[0m
+
+[0;32mI (888) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (928) wifi:AP's beacon interval = 102400 us, DTIM period = 3[0m
+[0;32mI (1898) esp_netif_handlers: sta ip: 192.168.137.24, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;32mI (1898) APP: Wi-Fi conectado y con IP[0m
+[0;32mI (1898) I2C: Escaneando bus I2C...[0m
+[0;33mW (1938) I2C: Sin respuesta en 0x76[0m
+[0;33mW (1938) I2C: Sin respuesta en 0x77[0m
+[0;33mW (1948) BME680: bme68x_init addr 0x76 err=-2[0m
+[0;33mW (1948) BME680: bme68x_init addr 0x77 err=-2[0m
+[0;31mE (1948) BME680: No se detectó BME680 en 0x76 ni 0x77. Revisa cableado/pull-ups/CS.[0m
+[0;32mI (1958) APP: ADC calibrado OK[0m
+[0;32mI (1968) APP: raw=2597 mv=2234 R=4772Ω lux=188.5[0m
+[0;32mI (1978) main_task: Returned from app_main()[0m
+[0;32mI (2268) APP: raw=2595 mv=2233 R=4778Ω lux=188.2[0m
+[0;32mI (2568) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (2868) APP: raw=2519 mv=2171 R=5200Ω lux=169.3[0m
+[0;32mI (2988) TB_HTTP: status=200 len=0[0m
+[0;32mI (2988) wifi:<ba-add>idx:0 (ifx:0, fe:b3:bc:f8:b5:8d), tid:0, ssn:14, winSize:64[0m
+[0;32mI (3168) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (3468) APP: raw=2537 mv=2186 R=5096Ω lux=173.6[0m
+[0;31mE (3628) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (3628) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (3638) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (3768) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (4068) APP: raw=2618 mv=2251 R=4660Ω lux=194.2[0m
+[0;32mI (4368) APP: raw=2631 mv=2262 R=4589Ω lux=198.0[0m
+[0;32mI (4668) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (4968) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (5268) APP: raw=2695 mv=2313 R=4267Ω lux=216.8[0m
+[0;32mI (5568) APP: raw=2670 mv=2293 R=4392Ω lux=209.1[0m
+[0;32mI (5868) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (6168) APP: raw=2593 mv=2231 R=4792Ω lux=187.5[0m
+[0;32mI (6468) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (6768) APP: raw=2634 mv=2264 R=4576Ω lux=198.7[0m
+[0;32mI (7068) APP: raw=2641 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (7368) APP: raw=2655 mv=2281 R=4467Ω lux=204.7[0m
+[0;32mI (7668) APP: raw=2688 mv=2308 R=4298Ω lux=214.8[0m
+[0;32mI (7968) APP: raw=2595 mv=2233 R=4778Ω lux=188.2[0m
+[0;32mI (8268) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (8568) APP: raw=2597 mv=2234 R=4772Ω lux=188.5[0m
+[0;32mI (8838) TB_HTTP: status=200 len=0[0m
+[0;32mI (8868) APP: raw=2591 mv=2229 R=4805Ω lux=186.9[0m
+[0;32mI (9168) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (9468) APP: raw=2658 mv=2283 R=4455Ω lux=205.4[0m
+[0;32mI (9768) APP: raw=2622 mv=2254 R=4641Ω lux=195.2[0m
+[0;32mI (10068) APP: raw=2654 mv=2280 R=4474Ω lux=204.4[0m
+[0;32mI (10368) APP: raw=2657 mv=2283 R=4455Ω lux=205.4[0m
+[0;32mI (10668) APP: raw=2722 mv=2335 R=4133Ω lux=225.6[0m
+[0;32mI (10968) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (11268) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (11568) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (11868) APP: raw=2611 mv=2246 R=4693Ω lux=192.5[0m
+[0;32mI (12168) APP: raw=2710 mv=2325 R=4194Ω lux=221.6[0m
+[0;32mI (12468) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (12768) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (13068) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (13368) APP: raw=2610 mv=2245 R=4699Ω lux=192.2[0m
+[0;32mI (13668) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (13968) APP: raw=2618 mv=2251 R=4660Ω lux=194.2[0m
+[0;32mI (14268) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (14568) APP: raw=2688 mv=2308 R=4298Ω lux=214.8[0m
+[0;32mI (14658) TB_HTTP: status=200 len=0[0m
+[0;32mI (14868) APP: raw=2622 mv=2254 R=4641Ω lux=195.2[0m
+[0;32mI (15168) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (15468) APP: raw=2672 mv=2295 R=4379Ω lux=209.9[0m
+[0;32mI (15768) APP: raw=2667 mv=2291 R=4404Ω lux=208.4[0m
+[0;32mI (16068) APP: raw=2707 mv=2323 R=4206Ω lux=220.8[0m
+[0;32mI (16368) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (16668) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (16968) APP: raw=2630 mv=2261 R=4595Ω lux=197.6[0m
+[0;32mI (17268) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (17568) APP: raw=2609 mv=2244 R=4706Ω lux=191.8[0m
+[0;32mI (17868) APP: raw=2639 mv=2268 R=4550Ω lux=200.1[0m
+[0;32mI (18168) APP: raw=2646 mv=2274 R=4512Ω lux=202.2[0m
+[0;32mI (18468) APP: raw=2647 mv=2275 R=4505Ω lux=202.6[0m
+[0;32mI (18768) APP: raw=2611 mv=2246 R=4693Ω lux=192.5[0m
+[0;32mI (19068) APP: raw=2545 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (19368) APP: raw=2594 mv=2232 R=4785Ω lux=187.9[0m
+[0;32mI (19668) APP: raw=2602 mv=2238 R=4745Ω lux=189.8[0m
+[0;32mI (19968) APP: raw=2539 mv=2188 R=5082Ω lux=174.2[0m
+[0;32mI (20268) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (20338) TB_HTTP: status=200 len=0[0m
+[0;31mE (20498) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (20498) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (20508) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (20568) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (20868) APP: raw=2647 mv=2275 R=4505Ω lux=202.6[0m
+[0;32mI (21168) APP: raw=2675 mv=2297 R=4367Ω lux=210.6[0m
+[0;32mI (21468) APP: raw=2606 mv=2241 R=4726Ω lux=190.8[0m
+[0;32mI (21768) APP: raw=2672 mv=2295 R=4379Ω lux=209.9[0m
+[0;32mI (22068) APP: raw=2651 mv=2278 R=4486Ω lux=203.6[0m
+[0;32mI (22368) APP: raw=2639 mv=2268 R=4550Ω lux=200.1[0m
+[0;32mI (22668) APP: raw=2704 mv=2320 R=4224Ω lux=219.6[0m
+[0;32mI (22968) APP: raw=2611 mv=2246 R=4693Ω lux=192.5[0m
+[0;32mI (23268) APP: raw=2631 mv=2262 R=4589Ω lux=198.0[0m
+[0;32mI (23568) APP: raw=2687 mv=2307 R=4304Ω lux=214.5[0m
+[0;32mI (23868) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (24168) APP: raw=2651 mv=2278 R=4486Ω lux=203.6[0m
+[0;32mI (24468) APP: raw=2630 mv=2261 R=4595Ω lux=197.6[0m
+[0;32mI (24768) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (25068) APP: raw=2619 mv=2252 R=4654Ω lux=194.5[0m
+[0;32mI (25368) APP: raw=2537 mv=2186 R=5096Ω lux=173.6[0m
+[0;32mI (25668) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (25968) APP: raw=2605 mv=2241 R=4726Ω lux=190.8[0m
+[0;32mI (26268) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (26338) TB_HTTP: status=200 len=0[0m
+[0;32mI (26568) APP: raw=2611 mv=2246 R=4693Ω lux=192.5[0m
+[0;32mI (26868) APP: raw=2549 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (27168) APP: raw=2679 mv=2300 R=4348Ω lux=211.8[0m
+[0;32mI (27468) APP: raw=2625 mv=2257 R=4621Ω lux=196.2[0m
+[0;32mI (27768) APP: raw=2647 mv=2275 R=4505Ω lux=202.6[0m
+[0;32mI (28068) APP: raw=2624 mv=2256 R=4628Ω lux=195.9[0m
+[0;32mI (28368) APP: raw=2695 mv=2313 R=4267Ω lux=216.8[0m
+[0;32mI (28668) APP: raw=2650 mv=2277 R=4493Ω lux=203.3[0m
+[0;32mI (28968) APP: raw=2678 mv=2299 R=4354Ω lux=211.4[0m
+[0;32mI (29268) APP: raw=2674 mv=2296 R=4373Ω lux=210.3[0m
+[0;32mI (29568) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (29868) APP: raw=2259 mv=1962 R=6820Ω lux=120.6[0m
+[0;32mI (30168) APP: raw=2320 mv=2011 R=6410Ω lux=130.4[0m
+[0;32mI (30468) APP: raw=2597 mv=2234 R=4772Ω lux=188.5[0m
+[0;32mI (30768) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (31068) APP: raw=2662 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (31368) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (31668) APP: raw=2519 mv=2171 R=5200Ω lux=169.3[0m
+[0;32mI (31968) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (32168) TB_HTTP: status=200 len=0[0m
+[0;32mI (32268) APP: raw=2597 mv=2234 R=4772Ω lux=188.5[0m
+[0;32mI (32568) APP: raw=2509 mv=2163 R=5257Ω lux=167.0[0m
+[0;32mI (32868) APP: raw=2642 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (33168) APP: raw=2651 mv=2278 R=4486Ω lux=203.6[0m
+[0;32mI (33468) APP: raw=2683 mv=2304 R=4323Ω lux=213.3[0m
+[0;32mI (33768) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (34068) APP: raw=2673 mv=2295 R=4379Ω lux=209.9[0m
+[0;32mI (34368) APP: raw=2607 mv=2242 R=4719Ω lux=191.2[0m
+[0;32mI (34668) APP: raw=2662 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (34968) APP: raw=2666 mv=2290 R=4410Ω lux=208.0[0m
+[0;32mI (35268) APP: raw=2591 mv=2229 R=4805Ω lux=186.9[0m
+[0;32mI (35568) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (35868) APP: raw=2583 mv=2223 R=4845Ω lux=185.0[0m
+[0;32mI (36168) APP: raw=2630 mv=2261 R=4595Ω lux=197.6[0m
+[0;32mI (36468) APP: raw=2607 mv=2242 R=4719Ω lux=191.2[0m
+[0;32mI (36768) APP: raw=2653 mv=2279 R=4480Ω lux=204.0[0m
+[0;32mI (37068) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (37368) APP: raw=2529 mv=2179 R=5145Ω lux=171.6[0m
+[0;31mE (37398) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (37398) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (37398) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (37668) APP: raw=2550 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (37968�ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF GIT-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Oct 15 2025 11:52:58[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=285f8h (165368) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00038620 vaddr=3ff80000 size=00004h (     4) load[0m
+[0;32mI (161) esp_image: segment 2: paddr=0003862c vaddr=3ffb0000 size=03f68h ( 16232) load[0m
+[0;32mI (173) esp_image: segment 3: paddr=0003c59c vaddr=40080000 size=03a7ch ( 14972) load[0m
+[0;32mI (181) esp_image: segment 4: paddr=00040020 vaddr=400d0020 size=a7a14h (686612) map[0m
+[0;32mI (419) esp_image: segment 5: paddr=000e7a3c vaddr=40083a7c size=14dd0h ( 85456) load[0m
+[0;32mI (465) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (465) boot: Disabling RNG early entropy source...[0m
+[0;32mI (477) cpu_start: Multicore app[0m
+[0;32mI (486) cpu_start: Pro cpu start user code[0m
+[0;32mI (486) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (486) app_init: Application information:[0m
+[0;32mI (489) app_init: Project name:     app-template[0m
+[0;32mI (494) app_init: App version:      1[0m
+[0;32mI (498) app_init: Compile time:     Oct 15 2025 11:52:49[0m
+[0;32mI (504) app_init: ELF file SHA256:  0c2300c94...[0m
+[0;32mI (509) app_init: ESP-IDF:          GIT-NOTFOUND[0m
+[0;32mI (515) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (519) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (524) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (537) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (543) heap_init: At 3FFB87E0 len 00027820 (158 KiB): DRAM[0m
+[0;32mI (549) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (555) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (562) heap_init: At 4009884C len 000077B4 (29 KiB): IRAM[0m
+[0;32mI (569) spi_flash: detected chip: generic[0m
+[0;32mI (572) spi_flash: flash io: dio[0m
+[0;33mW (577) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (588) main_task: Started on CPU0[0m
+[0;32mI (598) main_task: Calling app_main()[0m
+[0;32mI (638) wifi:wifi driver task: 3ffc0868, prio:23, stack:6656, core=0[0m
+[0;32mI (648) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (648) wifi:wifi certification version: v7.0[0m
+[0;32mI (648) wifi:config NVS flash: enabled[0m
+[0;32mI (648) wifi:config nano formating: disabled[0m
+[0;32mI (658) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (658) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (668) wifi:Init management short buffer num: 32[0m
+[0;32mI (668) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (678) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (678) wifi:Init static rx buffer num: 10[0m
+[0;32mI (678) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (688) wifi_init: rx ba win: 6[0m
+[0;32mI (688) wifi_init: accept mbox: 6[0m
+[0;32mI (688) wifi_init: tcpip mbox: 32[0m
+[0;32mI (698) wifi_init: udp mbox: 6[0m
+[0;32mI (698) wifi_init: tcp mbox: 6[0m
+[0;32mI (708) wifi_init: tcp tx win: 5760[0m
+[0;32mI (708) wifi_init: tcp rx win: 5760[0m
+[0;32mI (708) wifi_init: tcp mss: 1440[0m
+[0;32mI (718) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (718) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (728) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (808) wifi:mode : sta (24:0a:c4:5f:da:64)[0m
+[0;32mI (808) wifi:enable tsf[0m
+[0;32mI (828) wifi:new:<2,0>, old:<1,0>, ap:<255,255>, sta:<2,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (828) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (838) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (848) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (868) wifi:connected with Laurita, aid = 2, channel 2, BW20, bssid = fe:b3:bc:f8:b5:8d[0m
+[0;32mI (868) wifi:security: WPA2-PSK, phy: bgn, rssi: -49[0m
+[0;32mI (868) wifi:pm start, type: 1[0m
+
+[0;32mI (868) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (958) wifi:AP's beacon interval = 102400 us, DTIM period = 3[0m
+[0;32mI (1878) esp_netif_handlers: sta ip: 192.168.137.24, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;32mI (1878) APP: Wi-Fi conectado y con IP[0m
+[0;32mI (1878) I2C: Escaneando bus I2C...[0m
+[0;32mI (1918) I2C: Dispositivo en 0x77[0m
+[0;33mW (1918) I2C: Sin respuesta en 0x76[0m
+[0;32mI (1928) I2C: BME680 en 0x77, CHIP_ID=0x61 (esperado 0x61)[0m
+[0;33mW (1928) BME680: bme68x_init addr 0x76 err=-2[0m
+[0;32mI (1928) APP: ADC calibrado OK[0m
+[0;32mI (1938) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (1948) main_task: Returned from app_main()[0m
+[0;32mI (1948) BME680: BME680 detectado en 0x77[0m
+[0;32mI (2098) BME680: T=28.06 °C RH=53.22 % P=942.74 hPa Gas=148333 Ω[0m
+[0;32mI (2248) APP: raw=2521 mv=2173 R=5186Ω lux=169.9[0m
+[0;32mI (2548) APP: raw=2538 mv=2187 R=5089Ω lux=173.9[0m
+[0;32mI (2748) TB_HTTP: status=200 len=0[0m
+[0;32mI (2848) APP: raw=2642 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (2928) wifi:<ba-add>idx:0 (ifx:0, fe:b3:bc:f8:b5:8d), tid:0, ssn:14, winSize:64[0m
+[0;32mI (3148) APP: raw=2621 mv=2254 R=4641Ω lux=195.2[0m
+[0;32mI (3238) BME680: T=28.08 °C RH=52.80 % P=942.74 hPa Gas=7227 Ω[0m
+[0;32mI (3448) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;31mE (3638) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (3638) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (3648) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (3748) APP: raw=2618 mv=2251 R=4660Ω lux=194.2[0m
+[0;32mI (4048) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (4348) APP: raw=2702 mv=2319 R=4230Ω lux=219.2[0m
+[0;32mI (4378) BME680: T=28.13 °C RH=52.03 % P=942.74 hPa Gas=8220 Ω[0m
+[0;32mI (4648) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (4948) APP: raw=2672 mv=2295 R=4379Ω lux=209.9[0m
+[0;32mI (5248) APP: raw=2598 mv=2235 R=4765Ω lux=188.9[0m
+[0;32mI (5518) BME680: T=28.19 °C RH=50.85 % P=942.75 hPa Gas=9546 Ω[0m
+[0;32mI (5548) APP: raw=2611 mv=2246 R=4693Ω lux=192.5[0m
+[0;32mI (5848) APP: raw=2683 mv=2304 R=4323Ω lux=213.3[0m
+[0;32mI (6148) APP: raw=2639 mv=2268 R=4550Ω lux=200.1[0m
+[0;32mI (6448) APP: raw=2656 mv=2282 R=4461Ω lux=205.1[0m
+[0;32mI (6658) BME680: T=28.27 °C RH=49.76 % P=942.75 hPa Gas=10447 Ω[0m
+[0;32mI (6748) APP: raw=2637 mv=2266 R=4563Ω lux=199.4[0m
+[0;32mI (7048) APP: raw=2613 mv=2247 R=4686Ω lux=192.8[0m
+[0;32mI (7348) APP: raw=2628 mv=2259 R=4608Ω lux=196.9[0m
+[0;32mI (7648) APP: raw=2659 mv=2284 R=4448Ω lux=205.8[0m
+[0;32mI (7798) BME680: T=28.46 °C RH=50.99 % P=942.81 hPa Gas=10884 Ω[0m
+[0;32mI (7948) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (8248) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (8548) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (8738) TB_HTTP: status=200 len=0[0m
+[0;32mI (8848) APP: raw=2634 mv=2264 R=4576Ω lux=198.7[0m
+[0;32mI (8938) BME680: T=28.72 °C RH=54.76 % P=942.90 hPa Gas=11347 Ω[0m
+[0;32mI (9148) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (9448) APP: raw=2663 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (9748) APP: raw=2670 mv=2293 R=4392Ω lux=209.1[0m
+[0;32mI (10048) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (10078) BME680: T=29.00 °C RH=58.94 % P=942.97 hPa Gas=11765 Ω[0m
+[0;32mI (10348) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (10648) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (10948) APP: raw=2634 mv=2264 R=4576Ω lux=198.7[0m
+[0;32mI (11218) BME680: T=29.27 °C RH=62.50 % P=943.03 hPa Gas=12206 Ω[0m
+[0;32mI (11248) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (11548) APP: raw=2679 mv=2300 R=4348Ω lux=211.8[0m
+[0;32mI (11848) APP: raw=2657 mv=2283 R=4455Ω lux=205.4[0m
+[0;32mI (12148) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (12358) BME680: T=29.50 °C RH=65.22 % P=942.98 hPa Gas=12611 Ω[0m
+[0;32mI (12448) APP: raw=2674 mv=2296 R=4373Ω lux=210.3[0m
+[0;32mI (12748) APP: raw=2656 mv=2282 R=4461Ω lux=205.1[0m
+[0;32mI (13048) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (13348) APP: raw=2629 mv=2260 R=4602Ω lux=197.3[0m
+[0;32mI (13498) BME680: T=29.63 °C RH=65.49 % P=942.94 hPa Gas=13202 Ω[0m
+[0;32mI (13648) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (13948) APP: raw=2630 mv=2261 R=4595Ω lux=197.6[0m
+[0;32mI (14248) APP: raw=2610 mv=2245 R=4699Ω lux=192.2[0m
+[0;32mI (14548) APP: raw=2659 mv=2284 R=4448Ω lux=205.8[0m
+[0;32mI (14578) TB_HTTP: status=200 len=0[0m
+[0;32mI (14638) BME680: T=29.75 °C RH=63.25 % P=942.91 hPa Gas=13563 Ω[0m
+[0;32mI (14848) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (15148) APP: raw=2586 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (15448) APP: raw=2688 mv=2308 R=4298Ω lux=214.8[0m
+[0;32mI (15748) APP: raw=2693 mv=2312 R=4273Ω lux=216.4[0m
+[0;32mI (15778) BME680: T=29.83 °C RH=61.51 % P=942.89 hPa Gas=14028 Ω[0m
+[0;32mI (16048) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (16348) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (16648) APP: raw=2609 mv=2244 R=4706Ω lux=191.8[0m
+[0;32mI (16918) BME680: T=30.04 °C RH=61.32 % P=944.77 hPa Gas=14056 Ω[0m
+[0;32mI (16948) APP: raw=2641 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (17248) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (17548) APP: raw=2623 mv=2255 R=4634Ω lux=195.5[0m
+[0;32mI (17848) APP: raw=2622 mv=2254 R=4641Ω lux=195.2[0m
+[0;32mI (18058) BME680: T=30.27 °C RH=63.80 % P=947.12 hPa Gas=14113 Ω[0m
+[0;32mI (18148) APP: raw=2690 mv=2309 R=4292Ω lux=215.2[0m
+[0;32mI (18448) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (18748) APP: raw=2533 mv=2183 R=5117Ω lux=172.8[0m
+[0;32mI (19048) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (19198) BME680: T=30.48 °C RH=66.44 % P=949.11 hPa Gas=14326 Ω[0m
+[0;32mI (19348) APP: raw=2661 mv=2286 R=4436Ω lux=206.5[0m
+[0;32mI (19648) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (19948) APP: raw=2607 mv=2242 R=4719Ω lux=191.2[0m
+[0;32mI (20238) TB_HTTP: status=200 len=0[0m
+[0;32mI (20248) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (20338) BME680: T=30.66 °C RH=68.49 % P=950.75 hPa Gas=14607 Ω[0m
+[0;31mE (20418) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (20418) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (20418) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (20548) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (20848) APP: raw=2591 mv=2229 R=4805Ω lux=186.9[0m
+[0;32mI (21148) APP: raw=2645 mv=2273 R=4518Ω lux=201.8[0m
+[0;32mI (21448) APP: raw=2659 mv=2284 R=4448Ω lux=205.8[0m
+[0;32mI (21478) BME680: T=30.78 °C RH=69.78 % P=948.78 hPa Gas=14921 Ω[0m
+[0;32mI (21748) APP: raw=2656 mv=2282 R=4461Ω lux=205.1[0m
+[0;32mI (22048) APP: raw=2662 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (22348) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (22618) BME680: T=30.81 °C RH=68.60 % P=947.29 hPa Gas=15509 Ω[0m
+[0;32mI (22648) APP: raw=2687 mv=2307 R=4304Ω lux=214.5[0m
+[0;32mI (22948) APP: raw=2688 mv=2308 R=4298Ω lux=214.8[0m
+[0;32mI (23248) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (23548) APP: raw=2672 mv=2295 R=4379Ω lux=209.9[0m
+[0;32mI (23758) BME680: T=30.81 °C RH=64.95 % P=946.18 hPa Gas=15887 Ω[0m
+[0;32mI (23848) APP: raw=2689 mv=2308 R=4298Ω lux=214.8[0m
+[0;32mI (24148) APP: raw=2622 mv=2254 R=4641Ω lux=195.2[0m
+[0;32mI (24448) APP: raw=2649 mv=2276 R=4499Ω lux=202.9[0m
+[0;32mI (24748) APP: raw=2614 mv=2248 R=4680Ω lux=193.2[0m
+[0;32mI (24898) BME680: T=30.77 °C RH=60.66 % P=945.35 hPa Gas=16284 Ω[0m
+[0;32mI (25048) APP: raw=2667 mv=2291 R=4404Ω lux=208.4[0m
+[0;32mI (25348) APP: raw=2527 mv=2178 R=5152Ω lux=171.3[0m
+[0;32mI (25648) APP: raw=2592 mv=2230 R=4798Ω lux=187.2[0m
+[0;32mI (25948) APP: raw=2618 mv=2251 R=4660Ω lux=194.2[0m
+[0;32mI (26038) BME680: T=30.72 °C RH=56.76 % P=944.72 hPa Gas=16809 Ω[0m
+[0;32mI (26248) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (26268) TB_HTTP: status=200 len=0[0m
+[0;32mI (26548) APP: raw=2593 mv=2231 R=4792Ω lux=187.5[0m
+[0;32mI (26848) APP: raw=2502 mv=2158 R=5292Ω lux=165.7[0m
+[0;32mI (27148) APP: raw=2647 mv=2275 R=4505Ω lux=202.6[0m
+[0;32mI (27178) BME680: T=30.65 °C RH=53.46 % P=944.25 hPa Gas=17253 Ω[0m
+[0;32mI (27448) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (27748) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (28048) APP: raw=2704 mv=2320 R=4224Ω lux=219.6[0m
+[0;32mI (28318) BME680: T=30.56 °C RH=50.75 % P=943.89 hPa Gas=17874 Ω[0m
+[0;32mI (28348) APP: raw=2617 mv=2250 R=4667Ω lux=193.8[0m
+[0;32mI (28648) APP: raw=2663 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (28948) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (29248) APP: raw=2585 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (29458) BME680: T=30.47 °C RH=48.57 % P=943.62 hPa Gas=18443 Ω[0m
+[0;32mI (29548) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (29848) APP: raw=2624 mv=2256 R=4628Ω lux=195.9[0m
+[0;32mI (30148) APP: raw=2592 mv=2230 R=4798Ω lux=187.2[0m
+[0;32mI (30448) APP: raw=2653 mv=2279 R=4480Ω lux=204.0[0m
+[0;32mI (30598) BME680: T=30.36 °C RH=46.81 % P=943.42 hPa Gas=18980 Ω[0m
+[0;32mI (30748) APP: raw=2622 mv=2254 R=4641Ω lux=195.2[0m
+[0;32mI (31048) APP: raw=2651 mv=2278 R=4486Ω lux=203.6[0m
+[0;32mI (31348) APP: raw=2583 mv=2223 R=4845Ω lux=185.0[0m
+[0;32mI (31648) APP: raw=2714 mv=2328 R=4175Ω lux=222.8[0m
+[0;32mI (31738) BME680: T=30.26 °C RH=45.38 % P=943.26 hPa Gas=19586 Ω[0m
+[0;32mI (31948) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (32088) TB_HTTP: status=200 len=0[0m
+[0;32mI (32248) APP: raw=2610 mv=2245 R=4699Ω lux=192.2[0m
+[0;32mI (32548) APP: raw=2585 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (32848) APP: raw=2731 mv=2342 R=4091Ω lux=228.6[0m
+[0;32mI (32878) BME680: T=30.15 °C RH=44.23 % P=943.14 hPa Gas=20193 Ω[0m
+[0;32mI (33148) APP: raw=2685 mv=2305 R=4317Ω lux=213.7[0m
+[0;32mI (33448) APP: raw=2610 mv=2245 R=4699Ω lux=192.2[0m
+[0;32mI (33748) APP: raw=2610 mv=2245 R=4699Ω lux=192.2[0m
+[0;32mI (34018) BME680: T=30.05 °C RH=43.29 % P=943.06 hPa Gas=20818 Ω[0m
+[0;32mI (34048) APP: raw=2630 mv=2261 R=4595Ω lux=197.6[0m
+[0;32mI (34348) APP: raw=2609 mv=2244 R=4706Ω lux=191.8[0m
+[0;32mI (34648) APP: raw=2630 mv=2261 R=4595Ω lux=197.6[0m
+[0;32mI (34948) APP: raw=2590 mv=2229 R=4805Ω lux=186.9[0m
+[0;32mI (35158) BME680: T=29.94 °C RH=42.54 % P=942.99 hPa Gas=21350 Ω[0m
+[0;32mI (35248) APP: raw=2656 mv=2282 R=4461Ω lux=205.1[0m
+[0;32mI (35548) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (35848) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (36148) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (36298) BME680: T=29.84 °C RH=41.93 % P=942.94 hPa Gas=21911 Ω[0m
+[0;32mI (36448) APP: raw=2654 mv=2280 R=4474Ω lux=204.4[0m
+[0;32mI (36748) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (37048) APP: raw=2647 mv=2275 R=4505Ω lux=202.6[0m
+[0;31mE (37328) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (37328) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (37338) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (37348) APP: raw=2556 mv=2201 R=4993Ω lux=178.1[0m
+[0;32mI (37438) BME680: T=29.74 °C RH=41.44 % P=942.90 hPa Gas=22478 Ω[0m
+[0;32mI (37648) APP: raw=2593 mv=2231 R=4792Ω lux=187.5[0m
+[0;32mI (37928) TB_HTTP: status=200 len=0[0m
+[0;32mI (37948) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (38248) APP: raw=2581 mv=2221 R=4858Ω lux=184.3[0m
+[0;32mI (38548) APP: raw=2639 mv=2268 R=4550Ω lux=200.1[0m
+[0;32mI (38578) BME680: T=29.64 °C RH=41.02 % P=942.87 hPa Gas=22948 Ω[0m
+[0;32mI (38848) APP: raw=2624 mv=2256 R=4628Ω lux=195.9[0m
+[0;32mI (39148) APP: raw=2606 mv=2241 R=4726Ω lux=190.8[0m
+[0;32mI (39448) APP: raw=2611 mv=2246 R=4693Ω lux=192.5[0m
+[0;32mI (39718) BME680: T=29.54 °C RH=40.70 % P=942.85 hPa Gas=23623 Ω[0m
+[0;32mI (39748) APP: raw=2634 mv=2264 R=4576Ω lux=198.7[0m
+[0;32mI (40048) APP: raw=2694 mv=2312 R=4273Ω lux=216.4[0m
+[0;32mI (40348) APP: raw=2617 mv=2250 R=4667Ω lux=193.8[0m
+[0;32mI (40648) APP: raw=2631 mv=2262 R=4589Ω lux=198.0[0m
+[0;32mI (40858) BME680: T=29.44 °C RH=40.42 % P=942.82 hPa Gas=24167 Ω[0m
+[0;32mI (40948) APP: raw=2593 mv=2231 R=4792Ω lux=187.5[0m
+[0;32mI (41248) APP: raw=2683 mv=2304 R=4323Ω lux=213.3[0m
+[0;32mI (41548) APP: raw=2661 mv=2286 R=4436Ω lux=206.5[0m
+[0;32mI (41848) APP: raw=2618 mv=2251 R=4660Ω lux=194.2[0m
+[0;32mI (41998) BME680: T=29.35 °C RH=40.22 % P=942.80 hPa Gas=24696 Ω[0m
+[0;32mI (42148) APP: raw=2605 mv=2241 R=4726Ω lux=190.8[0m
+[0;32mI (42448) APP: raw=2669 mv=2292 R=4398Ω lux=208.8[0m
+[0;32mI (42748) APP: raw=2685 mv=2305 R=4317Ω lux=213.7[0m
+[0;32mI (43048) APP: raw=2641 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (43138) BME680: T=29.25 °C RH=40.05 % P=942.79 hPa Gas=25202 Ω[0m
+[0;32mI (43348) APP: raw=2599 mv=2236 R=4758Ω lux=189.2[0m
+[0;32mI (43648) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (43778) TB_HTTP: status=200 len=0[0m
+[0;32mI (43948) APP: raw=2651 mv=2278 R=4486Ω lux=203.6[0m
+[0;32mI (44248) APP: raw=2642 mv=2270 R=4537Ω lux=200.8[0m
+[0;33mW (44268) BME680: get_data rs=-2 n=0[0m
+[0;32mI (44548) APP: raw=2683 mv=2304 R=4323Ω lux=213.3[0m
+[0;32mI (44848) APP: raw=2677 mv=2299 R=4354Ω lux=211.4[0m
+[0;32mI (45148) APP: raw=2604 mv=2240 R=4732Ω lux=190.5[0m
+[0;32mI (45398) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (45448) APP: raw=2638 mv=2267 R=4557Ω lux=199.7[0m
+[0;32mI (45748) APP: raw=2614 mv=2248 R=4680Ω lux=193.2[0m
+[0;32mI (46048) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (46348) APP: raw=2673 mv=2295 R=4379Ω lux=209.9[0m
+[0;32mI (46528) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (46648) APP: raw=2677 mv=2299 R=4354Ω lux=211.4[0m
+[0;32mI (46948) APP: raw=2617 mv=2250 R=4667Ω lux=193.8[0m
+[0;32mI (47248) APP: raw=2694 mv=2312 R=4273Ω lux=216.4[0m
+[0;32mI (47548) APP: raw=2662 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (47658) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (47848) APP: raw=2657 mv=2283 R=4455Ω lux=205.4[0m
+[0;32mI (48148) APP: raw=2663 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (48448) APP: raw=2541 mv=2189 R=5075Ω lux=174.5[0m
+[0;32mI (48748) APP: raw=2667 mv=2291 R=4404Ω lux=208.4[0m
+[0;32mI (48798) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (49048) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (49348) APP: raw=2584 mv=2224 R=4838Ω lux=185.3[0m
+[0;32mI (49608) TB_HTTP: status=200 len=0[0m
+[0;32mI (49648) APP: raw=2600 mv=2237 R=4752Ω lux=189.5[0m
+[0;32mI (49928) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (49948) APP: raw=2615 mv=2249 R=4673Ω lux=193.5[0m
+[0;32mI (50248) APP: raw=2621 mv=2254 R=4641Ω lux=195.2[0m
+[0;32mI (50548) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (50848) APP: raw=2617 mv=2250 R=4667Ω lux=193.8[0m
+[0;32mI (51058) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (51148) APP: raw=2624 mv=2256 R=4628Ω lux=195.9[0m
+[0;32mI (51448) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (51748) APP: raw=2655 mv=2281 R=4467Ω lux=204.7[0m
+[0;32mI (52048) APP: raw=2647 mv=2275 R=4505Ω lux=202.6[0m
+[0;32mI (52188) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (52348) APP: raw=2541 mv=2189 R=5075Ω lux=174.5[0m
+[0;32mI (52648) APP: raw=2698 mv=2316 R=4249Ω lux=218.0[0m
+[0;32mI (52948) APP: raw=2651 mv=2278 R=4486Ω lux=203.6[0m
+[0;32mI (53248) APP: raw=2531 mv=2181 R=5131Ω lux=172.2[0m
+[0;32mI (53318) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (53548) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (53848) APP: raw=2676 mv=2298 R=4360Ω lux=211.0[0m
+[0;31mE (53898) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (53898) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (53908) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (54148) APP: raw=2545 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (54448) APP: raw=2542 mv=2190 R=5068Ω lux=174.8[0m
+[0;32mI (54448) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (54748) APP: raw=2614 mv=2248 R=4680Ω lux=193.2[0m
+[0;32mI (55048) APP: raw=2594 mv=2232 R=4785Ω lux=187.9[0m
+[0;32mI (55348) APP: raw=2642 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (55448) TB_HTTP: status=200 len=0[0m
+[0;32mI (55578) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (55648) APP: raw=2638 mv=2267 R=4557Ω lux=199.7[0m
+[0;32mI (55948) APP: raw=2601 mv=2237 R=4752Ω lux=189.5[0m
+[0;32mI (56248) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (56548) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (56708) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (56848) APP: raw=2702 mv=2319 R=4230Ω lux=219.2[0m
+[0;32mI (57148) APP: raw=2615 mv=2249 R=4673Ω lux=193.5[0m
+[0;32mI (57448) APP: raw=2606 mv=2241 R=4726Ω lux=190.8[0m
+[0;32mI (57748) APP: raw=2625 mv=2257 R=4621Ω lux=196.2[0m
+[0;32mI (57838) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (58048) APP: raw=2611 mv=2246 R=4693Ω lux=192.5[0m
+[0;32mI (58348) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (58648) APP: raw=2657 mv=2283 R=4455Ω lux=205.4[0m
+[0;32mI (58948) APP: raw=2688 mv=2308 R=4298Ω lux=214.8[0m
+[0;32mI (58968) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (59248) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (59548) APP: raw=2646 mv=2274 R=4512Ω lux=202.2[0m
+[0;32mI (59848) APP: raw=2623 mv=2255 R=4634Ω lux=195.5[0m
+[0;32mI (60098) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (60148) APP: raw=2647 mv=2275 R=4505Ω lux=202.6[0m
+[0;32mI (60448) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (60748) APP: raw=2604 mv=2240 R=4732Ω lux=190.5[0m
+[0;32mI (60978) TB_HTTP: status=200 len=0[0m
+[0;32mI (61048) APP: raw=2592 mv=2230 R=4798Ω lux=187.2[0m
+[0;32mI (61228) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (61348) APP: raw=2648 mv=2275 R=4505Ω lux=202.6[0m
+[0;32mI (61648) APP: raw=2620 mv=2253 R=4647Ω lux=194.9[0m
+[0;32mI (61948) APP: raw=2610 mv=2245 R=4699Ω lux=192.2[0m
+[0;32mI (62248) APP: raw=2624 mv=2256 R=4628Ω lux=195.9[0m
+[0;32mI (62358) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (62548) APP: raw=2677 mv=2299 R=4354Ω lux=211.4[0m
+[0;32mI (62848) APP: raw=2683 mv=2304 R=4323Ω lux=213.3[0m
+[0;32mI (63148) APP: raw=2633 mv=2263 R=4582Ω lux=198.3[0m
+[0;32mI (63448) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (63488) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (63748) APP: raw=2624 mv=2256 R=4628Ω lux=195.9[0m
+[0;32mI (64048) APP: raw=2639 mv=2268 R=4550Ω lux=200.1[0m
+[0;32mI (64348) APP: raw=2628 mv=2259 R=4608Ω lux=196.9[0m
+[0;32mI (64618) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (64648) APP: raw=2619 mv=2252 R=4654Ω lux=194.5[0m
+[0;32mI (64948) APP: raw=2624 mv=2256 R=4628Ω lux=195.9[0m
+[0;32mI (65248) APP: raw=2642 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (65548) APP: raw=2595 mv=2233 R=4778Ω lux=188.2[0m
+[0;32mI (65748) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (65848) APP: raw=2652 mv=2279 R=4480Ω lux=204.0[0m
+[0;32mI (66148) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (66448) APP: raw=2505 mv=2160 R=5278Ω lux=166.2[0m
+[0;32mI (66748) APP: raw=2591 mv=2229 R=4805Ω lux=186.9[0m
+[0;32mI (66798) TB_HTTP: status=200 len=0[0m
+[0;32mI (66878) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (67048) APP: raw=2670 mv=2293 R=4392Ω lux=209.1[0m
+[0;32mI (67348) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (67648) APP: raw=2651 mv=2278 R=4486Ω lux=203.6[0m
+[0;32mI (67948) APP: raw=2641 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (68008) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (68248) APP: raw=2601 mv=2237 R=4752Ω lux=189.5[0m
+[0;32mI (68548) APP: raw=2636 mv=2266 R=4563Ω lux=199.4[0m
+[0;32mI (68848) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (69138) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (69148) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (69448) APP: raw=2624 mv=2256 R=4628Ω lux=195.9[0m
+[0;32mI (69748) APP: raw=2586 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (70048) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (70268) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (70348) APP: raw=2621 mv=2254 R=4641Ω lux=195.2[0m
+[0;32mI (70648) APP: raw=2623 mv=2255 R=4634Ω lux=195.5[0m
+[0;31mE (70798) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (70798) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (70798) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (70948) APP: raw=2622 mv=2254 R=4641Ω lux=195.2[0m
+[0;32mI (71248) APP: raw=2619 mv=2252 R=4654Ω lux=194.5[0m
+[0;32mI (71398) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (71548) APP: raw=2633 mv=2263 R=4582Ω lux=198.3[0m
+[0;32mI (71848) APP: raw=2634 mv=2264 R=4576Ω lux=198.7[0m
+[0;32mI (72148) APP: raw=2651 mv=2278 R=4486Ω lux=203.6[0m
+[0;32mI (72448) APP: raw=2592 mv=2230 R=4798Ω lux=187.2[0m
+[0;32mI (72528) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (72638) TB_HTTP: status=200 len=0[0m
+[0;32mI (72748) APP: raw=2593 mv=2231 R=4792Ω lux=187.5[0m
+[0;32mI (73048) APP: raw=2613 mv=2247 R=4686Ω lux=192.8[0m
+[0;32mI (73348) APP: raw=2647 mv=2275 R=4505Ω lux=202.6[0m
+[0;32mI (73648) APP: raw=2619 mv=2252 R=4654Ω lux=194.5[0m
+[0;32mI (73658) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (73948) APP: raw=2692 mv=2311 R=4280Ω lux=216.0[0m
+[0;32mI (74248) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (74548) APP: raw=2677 mv=2299 R=4354Ω lux=211.4[0m
+[0;32mI (74788) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (74848) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (75148) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (75448) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (75748) APP: raw=2662 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (75918) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (76048) APP: raw=2618 mv=2251 R=4660Ω lux=194.2[0m
+[0;32mI (76348) APP: raw=2641 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (76648) APP: raw=2662 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (76948) APP: raw=2652 mv=2279 R=4480Ω lux=204.0[0m
+[0;32mI (77048) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (77248) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (77548) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (77848) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (78148) APP: raw=2634 mv=2264 R=4576Ω lux=198.7[0m
+[0;32mI (78178) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (78448) APP: raw=2498 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (78478) TB_HTTP: status=200 len=0[0m
+[0;32mI (78748) APP: raw=2604 mv=2240 R=4732Ω lux=190.5[0m
+[0;32mI (79048) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (79308) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (79348) APP: raw=2652 mv=2279 R=4480Ω lux=204.0[0m
+[0;32mI (79648) APP: raw=2672 mv=2295 R=4379Ω lux=209.9[0m
+[0;32mI (79948) APP: raw=2672 mv=2295 R=4379Ω lux=209.9[0m
+[0;32mI (80248) APP: raw=2615 mv=2249 R=4673Ω lux=193.5[0m
+[0;32mI (80438) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (80548) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (80848) APP: raw=2661 mv=2286 R=4436Ω lux=206.5[0m
+[0;32mI (81148) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (81448) APP: raw=2701 mv=2318 R=4236Ω lux=218.8[0m
+[0;32mI (81568) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (81748) APP: raw=2531 mv=2181 R=5131Ω lux=172.2[0m
+[0;32mI (82048) APP: raw=2624 mv=2256 R=4628Ω lux=195.9[0m
+[0;32mI (82348) APP: raw=2615 mv=2249 R=4673Ω lux=193.5[0m
+[0;32mI (82648) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (82698) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (82948) APP: raw=2639 mv=2268 R=4550Ω lux=200.1[0m
+[0;32mI (83248) APP: raw=2614 mv=2248 R=4680Ω lux=193.2[0m
+[0;32mI (83548) APP: raw=2642 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (83828) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (83848) APP: raw=2605 mv=2241 R=4726Ω lux=190.8[0m
+[0;32mI (84148) APP: raw=2595 mv=2233 R=4778Ω lux=188.2[0m
+[0;32mI (84318) TB_HTTP: status=200 len=0[0m
+[0;32mI (84448) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (84748) APP: raw=2521 mv=2173 R=5186Ω lux=169.9[0m
+[0;32mI (84958) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (85048) APP: raw=2667 mv=2291 R=4404Ω lux=208.4[0m
+[0;32mI (85348) APP: raw=2624 mv=2256 R=4628Ω lux=195.9[0m
+[0;32mI (85648) APP: raw=2637 mv=2266 R=4563Ω lux=199.4[0m
+[0;32mI (85948) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (86088) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (86248) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (86548) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (86848) APP: raw=2643 mv=2271 R=4531Ω lux=201.1[0m
+[0;32mI (87148) APP: raw=2672 mv=2295 R=4379Ω lux=209.9[0m
+[0;32mI (87218) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (87448) APP: raw=2598 mv=2235 R=4765Ω lux=188.9[0m
+[0;31mE (87688) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (87688) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (87698) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (87748) APP: raw=2589 mv=2228 R=4811Ω lux=186.6[0m
+[0;32mI (88048) APP: raw=2595 mv=2233 R=4778Ω lux=188.2[0m
+[0;32mI (88348) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (88348) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (88648) APP: raw=2641 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (88948) APP: raw=2592 mv=2230 R=4798Ω lux=187.2[0m
+[0;32mI (89248) APP: raw=2706 mv=2322 R=4212Ω lux=220.4[0m
+[0;32mI (89478) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (89548) APP: raw=2663 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (89848) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (90148) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (90158) TB_HTTP: status=200 len=0[0m
+[0;32mI (90448) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (90608) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (90748) APP: raw=2594 mv=2232 R=4785Ω lux=187.9[0m
+[0;32mI (91048) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (91348) APP: raw=2630 mv=2261 R=4595Ω lux=197.6[0m
+[0;32mI (91648) APP: raw=2615 mv=2249 R=4673Ω lux=193.5[0m
+[0;32mI (91738) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (91948) APP: raw=2624 mv=2256 R=4628Ω lux=195.9[0m
+[0;32mI (92248) APP: raw=2661 mv=2286 R=4436Ω lux=206.5[0m
+[0;32mI (92548) APP: raw=2622 mv=2254 R=4641Ω lux=195.2[0m
+[0;32mI (92848) APP: raw=2698 mv=2316 R=4249Ω lux=218.0[0m
+[0;33mW (92868) BME680: get_data rs=-2 n=0[0m
+[0;32mI (93148) APP: raw=2671 mv=2294 R=4385Ω lux=209.5[0m
+[0;32mI (93448) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (93748) APP: raw=2651 mv=2278 R=4486Ω lux=203.6[0m
+[0;33mW (93868) BME680: set_op_mode err=-2[0m
+[0;33mW (93998) BME680: get_data rs=-2 n=0[0m
+[0;32mI (94048) APP: raw=2637 mv=2266 R=4563Ω lux=199.4[0m
+[0;32mI (94348) APP: raw=2629 mv=2260 R=4602Ω lux=197.3[0m
+[0;32mI (94648) APP: raw=2636 mv=2266 R=4563Ω lux=199.4[0m
+[0;32mI (94948) APP: raw=2676 mv=2298 R=4360Ω lux=211.0[0m
+[0;33mW (94998) BME680: set_op_mode err=-2[0m
+[0;33mW (95128) BME680: get_data rs=-2 n=0[0m
+[0;32mI (95248) APP: raw=2686 mv=2306 R=4310Ω lux=214.1[0m
+[0;32mI (95548) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (95848) APP: raw=2538 mv=2187 R=5089Ω lux=173.9[0m
+[0;32mI (95988) TB_HTTP: status=200 len=0[0m
+[0;33mW (96128) BME680: set_op_mode err=-2[0m
+[0;32mI (96148) APP: raw=2586 mv=2225 R=4831Ω lux=185.6[0m
+[0;33mW (96258) BME680: get_data rs=-2 n=0[0m
+[0;32mI (96448) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (96748) APP: raw=2654 mv=2280 R=4474Ω lux=204.4[0m
+[0;32mI (97048) APP: raw=2631 mv=2262 R=4589Ω lux=198.0[0m
+[0;33mW (97258) BME680: set_op_mode err=-2[0m
+[0;32mI (97348) APP: raw=2700 mv=2317 R=4243Ω lux=218.4[0m
+[0;33mW (97388) BME680: get_data rs=-2 n=0[0m
+[0;32mI (97648) APP: raw=2647 mv=2275 R=4505Ω lux=202.6[0m
+[0;32mI (97948) APP: raw=2677 mv=2299 R=4354Ω lux=211.4[0m
+[0;32mI (98248) APP: raw=2637 mv=2266 R=4563Ω lux=199.4[0m
+[0;33mW (98388) BME680: set_op_mode err=-2[0m
+[0;32mI (98518) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (98548) APP: raw=2629 mv=2260 R=4602Ω lux=197.3[0m
+[0;32mI (98848) APP: raw=2704 mv=2320 R=4224Ω lux=219.6[0m
+[0;32mI (99148) APP: raw=2673 mv=2295 R=4379Ω lux=209.9[0m
+[0;32mI (99448) APP: raw=2663 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (99648) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (99748) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (100048) APP: raw=2647 mv=2275 R=4505Ω lux=202.6[0m
+[0;32mI (100348) APP: raw=2643 mv=2271 R=4531Ω lux=201.1[0m
+[0;32mI (100648) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (100778) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (100948) APP: raw=2622 mv=2254 R=4641Ω lux=195.2[0m
+[0;32mI (101248) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (101548) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (101828) TB_HTTP: status=200 len=0[0m
+[0;32mI (101848) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (101908) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (102148) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (102448) APP: raw=2613 mv=2247 R=4686Ω lux=192.8[0m
+[0;32mI (102748) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (103038) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (103048) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (103348) APP: raw=2618 mv=2251 R=4660Ω lux=194.2[0m
+[0;32mI (103648) APP: raw=2610 mv=2245 R=4699Ω lux=192.2[0m
+[0;31mE (103668) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (103668) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (103678) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (103948) APP: raw=2522 mv=2174 R=5179Ω lux=170.2[0m
+[0;32mI (104168) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (104248) APP: raw=2674 mv=2296 R=4373Ω lux=210.3[0m
+[0;32mI (104548) APP: raw=2655 mv=2281 R=4467Ω lux=204.7[0m
+[0;32mI (104848) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (105148) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;33mW (105168) BME680: set_op_mode err=-2[0m
+[0;33mW (105298) BME680: get_data rs=-2 n=0[0m
+[0;32mI (105448) APP: raw=2704 mv=2320 R=4224Ω lux=219.6[0m
+[0;32mI (105748) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (106048) APP: raw=2651 mv=2278 R=4486Ω lux=203.6[0m
+[0;33mW (106298) BME680: set_op_mode err=-2[0m
+[0;32mI (106348) APP: raw=2654 mv=2280 R=4474Ω lux=204.4[0m
+[0;33mW (106478) BME680: get_data rs=2 n=0[0m
+[0;32mI (106648) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (106948) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (107248) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (107548) APP: raw=2618 mv=2251 R=4660Ω lux=194.2[0m
+[0;32mI (107608) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (107668) TB_HTTP: status=200 len=0[0m
+[0;32mI (107848) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (108148) APP: raw=2602 mv=2238 R=4745Ω lux=189.8[0m
+[0;32mI (108448) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;33mW (108738) BME680: get_data rs=-2 n=0[0m
+[0;32mI (108748) APP: raw=2586 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (109048) APP: raw=2663 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (109348) APP: raw=2619 mv=2252 R=4654Ω lux=194.5[0m
+[0;32mI (109648) APP: raw=2695 mv=2313 R=4267Ω lux=216.8[0m
+[0;32mI (109868) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (109948) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (110248) APP: raw=2653 mv=2279 R=4480Ω lux=204.0[0m
+[0;32mI (110548) APP: raw=2644 mv=2272 R=4525Ω lux=201.5[0m
+[0;32mI (110848) APP: raw=2625 mv=2257 R=4621Ω lux=196.2[0m
+[0;33mW (110998) BME680: get_data rs=-2 n=0[0m
+[0;32mI (111148) APP: raw=2650 mv=2277 R=4493Ω lux=203.3[0m
+[0;32mI (111448) APP: raw=2640 mv=2269 R=4544Ω lux=200.4[0m
+[0;32mI (111748) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (112048) APP: raw=2657 mv=2283 R=4455Ω lux=205.4[0m
+[0;32mI (112128) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (112348) APP: raw=2613 mv=2247 R=4686Ω lux=192.8[0m
+[0;32mI (112648) APP: raw=2667 mv=2291 R=4404Ω lux=208.4[0m
+[0;32mI (112948) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (113248) APP: raw=2597 mv=2234 R=4772Ω lux=188.5[0m
+[0;32mI (113258) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (113498) TB_HTTP: status=200 len=0[0m
+[0;32mI (113548) APP: raw=2585 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (113848) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (114148) APP: raw=2705 mv=2321 R=4218Ω lux=220.0[0m
+[0;32mI (114388) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (114448) APP: raw=2641 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (114748) APP: raw=2631 mv=2262 R=4589Ω lux=198.0[0m
+[0;32mI (115048) APP: raw=2697 mv=2315 R=4255Ω lux=217.6[0m
+[0;32mI (115348) APP: raw=2657 mv=2283 R=4455Ω lux=205.4[0m
+[0;32mI (115518) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (115648) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (115948) APP: raw=2605 mv=2241 R=4726Ω lux=190.8[0m
+[0;32mI (116248) APP: raw=2631 mv=2262 R=4589Ω lux=198.0[0m
+[0;32mI (116548) APP: raw=2624 mv=2256 R=4628Ω lux=195.9[0m
+[0;32mI (116648) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (116848) APP: raw=2677 mv=2299 R=4354Ω lux=211.4[0m
+[0;32mI (117148) APP: raw=2637 mv=2266 R=4563Ω lux=199.4[0m
+[0;32mI (117448) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (117748) APP: raw=2637 mv=2266 R=4563Ω lux=199.4[0m
+[0;32mI (117778) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (118048) APP: raw=2615 mv=2249 R=4673Ω lux=193.5[0m
+[0;32mI (118348) APP: raw=2710 mv=2325 R=4194Ω lux=221.6[0m
+[0;32mI (118648) APP: raw=2609 mv=2244 R=4706Ω lux=191.8[0m
+[0;32mI (118908) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (118948) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (119248) APP: raw=2622 mv=2254 R=4641Ω lux=195.2[0m
+[0;32mI (119338) TB_HTTP: status=200 len=0[0m
+[0;32mI (119548) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (119848) APP: raw=2654 mv=2280 R=4474Ω lux=204.4[0m
+[0;32mI (120038) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (120148) APP: raw=2631 mv=2262 R=4589Ω lux=198.0[0m
+[0;32mI (120448) APP: raw=2601 mv=2237 R=4752Ω lux=189.5[0m
+[0;31mE (120568) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (120568) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (120568) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (120748) APP: raw=2599 mv=2236 R=4758Ω lux=189.2[0m
+[0;32mI (121048) APP: raw=2647 mv=2275 R=4505Ω lux=202.6[0m
+[0;32mI (121168) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (121348) APP: raw=2699 mv=2316 R=4249Ω lux=218.0[0m
+[0;32mI (121648) APP: raw=2611 mv=2246 R=4693Ω lux=192.5[0m
+[0;32mI (121948) APP: raw=2683 mv=2304 R=4323Ω lux=213.3[0m
+[0;32mI (122248) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (122298) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (122548) APP: raw=2677 mv=2299 R=4354Ω lux=211.4[0m
+[0;32mI (122848) APP: raw=2673 mv=2295 R=4379Ω lux=209.9[0m
+[0;32mI (123148) APP: raw=2630 mv=2261 R=4595Ω lux=197.6[0m
+[0;32mI (123428) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (123448) APP: raw=2480 mv=2140 R=5421Ω lux=160.8[0m
+[0;32mI (123748) APP: raw=2641 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (124048) APP: raw=2674 mv=2296 R=4373Ω lux=210.3[0m
+[0;32mI (124348) APP: raw=2545 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (124558) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (124648) APP: raw=2519 mv=2171 R=5200Ω lux=169.3[0m
+[0;32mI (124948) APP: raw=2650 mv=2277 R=4493Ω lux=203.3[0m
+[0;32mI (125168) TB_HTTP: status=200 len=0[0m
+[0;32mI (125248) APP: raw=2606 mv=2241 R=4726Ω lux=190.8[0m
+[0;32mI (125548) APP: raw=2622 mv=2254 R=4641Ω lux=195.2[0m
+[0;32mI (125688) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (125848) APP: raw=2646 mv=2274 R=4512Ω lux=202.2[0m
+[0;32mI (126148) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (126448) APP: raw=1777 mv=1574 R=10966Ω lux=66.6[0m
+[0;32mI (126748) APP: raw=1071 mv=1005 R=22836Ω lux=26.6[0m
+[0;32mI (126818) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (127048) APP: raw=1146 mv=1065 R=20986Ω lux=29.6[0m
+[0;32mI (127348) APP: raw=1173 mv=1087 R=20359Ω lux=30.7[0m
+[0;32mI (127648) APP: raw=1171 mv=1085 R=20415Ω lux=30.6[0m
+[0;32mI (127948) APP: raw=1088 mv=1019 R=22385Ω lux=27.3[0m
+[0;32mI (127948) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (128248) APP: raw=1070 mv=1004 R=22869Ω lux=26.6[0m
+[0;32mI (128548) APP: raw=1119 mv=1044 R=21609Ω lux=28.5[0m
+[0;32mI (128848) APP: raw=1177 mv=1090 R=20275Ω lux=30.9[0m
+[0;32mI (129078) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (129148) APP: raw=1157 mv=1074 R=20726Ω lux=30.1[0m
+[0;32mI (129448) APP: raw=1123 mv=1047 R=21519Ω lux=28.7[0m
+[0;32mI (129748) APP: raw=1131 mv=1053 R=21339Ω lux=29.0[0m
+[0;32mI (130048) APP: raw=1120 mv=1044 R=21609Ω lux=28.5[0m
+[0;32mI (130208) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (130348) APP: raw=1103 mv=1031 R=22008Ω lux=27.9[0m
+[0;32mI (130648) APP: raw=1111 mv=1037 R=21823Ω lux=28.2[0m
+[0;32mI (130948) APP: raw=1070 mv=1004 R=22869Ω lux=26.6[0m
+[0;32mI (131008) TB_HTTP: status=200 len=0[0m
+[0;32mI (131248) APP: raw=1139 mv=1060 R=21132Ω lux=29.3[0m
+[0;32mI (131338) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (131548) APP: raw=1014 mv=959 R=24411Ω lux=24.5[0m
+[0;32mI (131848) APP: raw=1147 mv=1066 R=20957Ω lux=29.7[0m
+[0;32mI (132148) APP: raw=1207 mv=1114 R=19623Ω lux=32.2[0m
+[0;32mI (132448) APP: raw=1125 mv=1048 R=21489Ω lux=28.7[0m
+[0;32mI (132468) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (132748) APP: raw=1142 mv=1062 R=21073Ω lux=29.4[0m
+[0;32mI (133048) APP: raw=1175 mv=1089 R=20303Ω lux=30.9[0m
+[0;32mI (133348) APP: raw=1358 mv=1236 R=16699Ω lux=39.4[0m
+[0;32mI (133598) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (133648) APP: raw=2609 mv=2244 R=4706Ω lux=191.8[0m
+[0;32mI (133948) APP: raw=2597 mv=2234 R=4772Ω lux=188.5[0m
+[0;32mI (134248) APP: raw=2663 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (134548) APP: raw=2672 mv=2295 R=4379Ω lux=209.9[0m
+[0;32mI (134728) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (134848) APP: raw=2593 mv=2231 R=4792Ω lux=187.5[0m
+[0;32mI (135148) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (135448) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (135748) APP: raw=2481 mv=2141 R=5413Ω lux=161.0[0m
+[0;32mI (135858) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (136048) APP: raw=2599 mv=2236 R=4758Ω lux=189.2[0m
+[0;32mI (136348) APP: raw=2530 mv=2180 R=5138Ω lux=171.9[0m
+[0;32mI (136648) APP: raw=2630 mv=2261 R=4595Ω lux=197.6[0m
+[0;32mI (136858) TB_HTTP: status=200 len=0[0m
+[0;32mI (136948) APP: raw=2627 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (136988) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (137248) APP: raw=2594 mv=2232 R=4785Ω lux=187.9[0m
+[0;31mE (137458) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (137458) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (137468) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (137548) APP: raw=2538 mv=2187 R=5089Ω lux=173.9[0m
+[0;32mI (137848) APP: raw=2637 mv=2266 R=4563Ω lux=199.4[0m
+[0;32mI (138118) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (138148) APP: raw=2599 mv=2236 R=4758Ω lux=189.2[0m
+[0;32mI (138448) APP: raw=2458 mv=2122 R=5551Ω lux=156.0[0m
+[0;32mI (138748) APP: raw=2590 mv=2229 R=4805Ω lux=186.9[0m
+[0;32mI (139048) APP: raw=2581 mv=2221 R=4858Ω lux=184.3[0m
+[0;32mI (139248) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (139348) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (139648) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (139948) APP: raw=2553 mv=2199 R=5007Ω lux=177.5[0m
+[0;32mI (140248) APP: raw=2651 mv=2278 R=4486Ω lux=203.6[0m
+[0;32mI (140378) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (140548) APP: raw=2583 mv=2223 R=4845Ω lux=185.0[0m
+[0;32mI (140848) APP: raw=2638 mv=2267 R=4557Ω lux=199.7[0m
+[0;32mI (141148) APP: raw=2653 mv=2279 R=4480Ω lux=204.0[0m
+[0;32mI (141448) APP: raw=2619 mv=2252 R=4654Ω lux=194.5[0m
+[0;32mI (141508) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (141748) APP: raw=2590 mv=2229 R=4805Ω lux=186.9[0m
+[0;32mI (142048) APP: raw=2556 mv=2201 R=4993Ω lux=178.1[0m
+[0;32mI (142348) APP: raw=2521 mv=2173 R=5186Ω lux=169.9[0m
+[0;32mI (142638) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (142648) APP: raw=2541 mv=2189 R=5075Ω lux=174.5[0m
+[0;32mI (142688) TB_HTTP: status=200 len=0[0m
+[0;32mI (142948) APP: raw=2481 mv=2141 R=5413Ω lux=161.0[0m
+[0;32mI (143248) APP: raw=2583 mv=2223 R=4845Ω lux=185.0[0m
+[0;32mI (143548) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (143768) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (143848) APP: raw=2628 mv=2259 R=4608Ω lux=196.9[0m
+[0;32mI (144148) APP: raw=2590 mv=2229 R=4805Ω lux=186.9[0m
+[0;32mI (144448) APP: raw=2641 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (144748) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (144898) BME680: T=32.81 °C RH=100.00 % P=671.84 hPa Gas=810247 Ω[0m
+[0;32mI (145048) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (145348) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (145648) APP: raw=2535 mv=2184 R=5110Ω lux=173.1[0m
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF GIT-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Oct 15 2025 11:52:58[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=285f8h (165368) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00038620 vaddr=3ff80000 size=00004h (     4) load[0m
+[0;32mI (161) esp_image: segment 2: paddr=0003862c vaddr=3ffb0000 size=03f68h ( 16232) load[0m
+[0;32mI (173) esp_image: segment 3: paddr=0003c59c vaddr=40080000 size=03a7ch ( 14972) load[0m
+[0;32mI (181) esp_image: segment 4: paddr=00040020 vaddr=400d0020 size=a7a14h (686612) map[0m
+[0;32mI (419) esp_image: segment 5: paddr=000e7a3c vaddr=40083a7c size=14dd0h ( 85456) load[0m
+[0;32mI (465) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (465) boot: Disabling RNG early entropy source...[0m
+[0;32mI (477) cpu_start: Multicore app[0m
+[0;32mI (485) cpu_start: Pro cpu start user code[0m
+[0;32mI (486) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (486) app_init: Application information:[0m
+[0;32mI (488) app_init: Project name:     app-template[0m
+[0;32mI (494) app_init: App version:      1[0m
+[0;32mI (498) app_init: Compile time:     Oct 15 2025 11:52:49[0m
+[0;32mI (504) app_init: ELF file SHA256:  0c2300c94...[0m
+[0;32mI (509) app_init: ESP-IDF:          GIT-NOTFOUND[0m
+[0;32mI (515) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (519) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (524) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (529) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (537) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (542) heap_init: At 3FFB87E0 len 00027820 (158 KiB): DRAM[0m
+[0;32mI (549) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (555) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (562) heap_init: At 4009884C len 000077B4 (29 KiB): IRAM[0m
+[0;32mI (569) spi_flash: detected chip: generic[0m
+[0;32mI (572) spi_flash: flash io: dio[0m
+[0;33mW (576) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (588) main_task: Started on CPU0[0m
+[0;32mI (598) main_task: Calling app_main()[0m
+[0;32mI (638) wifi:wifi driver task: 3ffc0868, prio:23, stack:6656, core=0[0m
+[0;32mI (648) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (648) wifi:wifi certification version: v7.0[0m
+[0;32mI (648) wifi:config NVS flash: enabled[0m
+[0;32mI (648) wifi:config nano formating: disabled[0m
+[0;32mI (658) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (658) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (668) wifi:Init management short buffer num: 32[0m
+[0;32mI (668) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (678) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (678) wifi:Init static rx buffer num: 10[0m
+[0;32mI (678) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (688) wifi_init: rx ba win: 6[0m
+[0;32mI (688) wifi_init: accept mbox: 6[0m
+[0;32mI (688) wifi_init: tcpip mbox: 32[0m
+[0;32mI (698) wifi_init: udp mbox: 6[0m
+[0;32mI (698) wifi_init: tcp mbox: 6[0m
+[0;32mI (708) wifi_init: tcp tx win: 5760[0m
+[0;32mI (708) wifi_init: tcp rx win: 5760[0m
+[0;32mI (708) wifi_init: tcp mss: 1440[0m
+[0;32mI (718) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (718) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (728) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (808) wifi:mode : sta (24:0a:c4:5f:da:64)[0m
+[0;32mI (808) wifi:enable tsf[0m
+[0;32mI (818) wifi:new:<2,0>, old:<1,0>, ap:<255,255>, sta:<2,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (818) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (828) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (838) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (858) wifi:connected with Laurita, aid = 3, channel 2, BW20, bssid = fe:b3:bc:f8:b5:8d[0m
+[0;32mI (858) wifi:security: WPA2-PSK, phy: bgn, rssi: -47[0m
+[0;32mI (868) wifi:pm start, type: 1[0m
+
+[0;32mI (868) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (928) wifi:AP's beacon interval = 102400 us, DTIM period = 3[0m
+[0;32mI (1878) esp_netif_handlers: sta ip: 192.168.137.24, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;32mI (1878) APP: Wi-Fi conectado y con IP[0m
+[0;32mI (1878) I2C: Escaneando bus I2C...[0m
+[0;32mI (1918) I2C: Dispositivo en 0x77[0m
+[0;33mW (1918) I2C: Sin respuesta en 0x76[0m
+[0;32mI (1928) I2C: BME680 en 0x77, CHIP_ID=0x61 (esperado 0x61)[0m
+[0;33mW (1928) BME680: bme68x_init addr 0x76 err=-2[0m
+[0;32mI (1928) APP: ADC calibrado OK[0m
+[0;32mI (1938) APP: raw=2607 mv=2242 R=4719Ω lux=191.2[0m
+[0;32mI (1948) main_task: Returned from app_main()[0m
+[0;32mI (1948) BME680: BME680 detectado en 0x77[0m
+[0;32mI (2108) BME680: T=30.98 °C RH=50.03 % P=942.80 hPa Gas=179435 Ω[0m
+[0;32mI (2238) APP: raw=2651 mv=2278 R=4486Ω lux=203.6[0m
+[0;32mI (2538) APP: raw=2611 mv=2246 R=4693Ω lux=192.5[0m
+[0;32mI (2638) TB_HTTP: status=200 len=0[0m
+[0;32mI (2648) wifi:<ba-add>idx:0 (ifx:0, fe:b3:bc:f8:b5:8d), tid:0, ssn:13, winSize:64[0m
+[0;32mI (2838) APP: raw=2512 mv=2166 R=5235Ω lux=167.9[0m
+[0;32mI (3138) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (3248) BME680: T=30.98 °C RH=49.44 % P=942.78 hPa Gas=9056 Ω[0m
+[0;32mI (3438) APP: raw=2593 mv=2231 R=4792Ω lux=187.5[0m
+[0;31mE (3628) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (3628) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (3638) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (3738) APP: raw=2595 mv=2233 R=4778Ω lux=188.2[0m
+[0;32mI (4038) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (4338) APP: raw=2605 mv=2241 R=4726Ω lux=190.8[0m
+[0;32mI (4388) BME680: T=31.01 °C RH=48.69 % P=942.78 hPa Gas=10694 Ω[0m
+[0;32mI (4638) APP: raw=2641 mv=2270 R=4537Ω lux=200.8[0m
+[0;32mI (4938) APP: raw=2638 mv=2267 R=4557Ω lux=199.7[0m
+[0;32mI (5238) APP: raw=2599 mv=2236 R=4758Ω lux=189.2[0m
+[0;32mI (5528) BME680: T=31.04 °C RH=48.78 % P=942.80 hPa Gas=12270 Ω[0m
+[0;32mI (5538) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;32mI (5838) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (6138) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (6438) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (6668) BME680: T=31.12 °C RH=50.80 % P=943.06 hPa Gas=13484 Ω[0m
+[0;32mI (6738) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (7038) APP: raw=2597 mv=2234 R=4772Ω lux=188.5[0m
+[0;32mI (7338) APP: raw=2586 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (7638) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (7808) BME680: T=31.21 °C RH=53.21 % P=943.65 hPa Gas=14346 Ω[0m
+[0;32mI (7938) APP: raw=2487 mv=2146 R=5377Ω lux=162.4[0m
+[0;32mI (8238) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (8538) APP: raw=2509 mv=2163 R=5257Ω lux=167.0[0m
+[0;32mI (8668) TB_HTTP: status=200 len=0[0m
+[0;32mI (8838) APP: raw=2535 mv=2184 R=5110Ω lux=173.1[0m
+[0;32mI (8948) BME680: T=31.32 °C RH=55.18 % P=944.30 hPa Gas=15018 Ω[0m
+[0;32mI (9138) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (9438) APP: raw=2659 mv=2284 R=4448Ω lux=205.8[0m
+[0;32mI (9738) APP: raw=2604 mv=2240 R=4732Ω lux=190.5[0m
+[0;32mI (10038) APP: raw=2594 mv=2232 R=4785Ω lux=187.9[0m
+[0;32mI (10088) BME680: T=31.43 °C RH=56.65 % P=944.94 hPa Gas=15578 Ω[0m
+[0;32mI (10338) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (10638) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (10938) APP: raw=2612 mv=2246 R=4693Ω lux=192.5[0m
+[0;32mI (11228) BME680: T=31.53 °C RH=57.73 % P=945.55 hPa Gas=16009 Ω[0m
+[0;32mI (11238) APP: raw=2597 mv=2234 R=4772Ω lux=188.5[0m
+[0;32mI (11538) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (11838) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (12138) APP: raw=2643 mv=2271 R=4531Ω lux=201.1[0m
+[0;32mI (12368) BME680: T=31.62 °C RH=58.53 % P=946.13 hPa Gas=16347 Ω[0m
+[0;32mI (12438) APP: raw=2611 mv=2246 R=4693Ω lux=192.5[0m
+[0;32mI (12738) APP: raw=2617 mv=2250 R=4667Ω lux=193.8[0m
+[0;32mI (13038) APP: raw=2610 mv=2245 R=4699Ω lux=192.2[0m
+[0;32mI (13338) APP: raw=2593 mv=2231 R=4792Ω lux=187.5[0m
+[0;32mI (13508) BME680: T=31.70 °C RH=59.14 % P=946.67 hPa Gas=16714 Ω[0m
+[0;32mI (13638) APP: raw=2619 mv=2252 R=4654Ω lux=194.5[0m
+[0;32mI (13938) APP: raw=2646 mv=2274 R=4512Ω lux=202.2[0m
+[0;32mI (14238) APP: raw=2483 mv=2142 R=5406Ω lux=161.3[0m
+[0;32mI (14458) TB_HTTP: status=200 len=0[0m
+[0;32mI (14538) APP: raw=2546 mv=2193 R=5048Ω lux=175.7[0m
+[0;32mI (14648) BME680: T=31.78 °C RH=59.60 % P=947.17 hPa Gas=17028 Ω[0m
+[0;32mI (14838) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (15138) APP: raw=2542 mv=2190 R=5068Ω lux=174.8[0m
+[0;32mI (15438) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (15738) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (15788) BME680: T=31.85 °C RH=60.00 % P=947.62 hPa Gas=17253 Ω[0m
+[0;32mI (16038) APP: raw=2604 mv=2240 R=4732Ω lux=190.5[0m
+[0;32mI (16338) APP: raw=2615 mv=2249 R=4673Ω lux=193.5[0m
+[0;32mI (16638) APP: raw=2581 mv=2221 R=4858Ω lux=184.3[0m
+[0;32mI (16928) BME680: T=31.91 °C RH=60.32 % P=948.04 hPa Gas=17529 Ω[0m
+[0;32mI (16938) APP: raw=2597 mv=2234 R=4772Ω lux=188.5[0m
+[0;32mI (17238) APP: raw=2634 mv=2264 R=4576Ω lux=198.7[0m
+[0;32mI (17538) APP: raw=2606 mv=2241 R=4726Ω lux=190.8[0m
+[0;32mI (17838) APP: raw=2595 mv=2233 R=4778Ω lux=188.2[0m
+[0;32mI (18068) BME680: T=31.97 °C RH=60.58 % P=948.43 hPa Gas=17722 Ω[0m
+[0;32mI (18138) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (18438) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (18738) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (19038) APP: raw=2592 mv=2230 R=4798Ω lux=187.2[0m
+[0;32mI (19208) BME680: T=32.02 °C RH=60.83 % P=948.80 hPa Gas=17951 Ω[0m
+[0;32mI (19338) APP: raw=2606 mv=2241 R=4726Ω lux=190.8[0m
+[0;32mI (19638) APP: raw=2509 mv=2163 R=5257Ω lux=167.0[0m
+[0;32mI (19938) APP: raw=2534 mv=2183 R=5117Ω lux=172.8[0m
+[0;32mI (20238) APP: raw=2543 mv=2191 R=5062Ω lux=175.1[0m
+[0;32mI (20288) TB_HTTP: status=200 len=0[0m
+[0;32mI (20348) BME680: T=32.06 °C RH=61.05 % P=949.14 hPa Gas=18202 Ω[0m
+[0;32mI (20538) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;31mE (20628) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (20628) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (20628) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (20838) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (21138) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (21438) APP: raw=2599 mv=2236 R=4758Ω lux=189.2[0m
+[0;32mI (21488) BME680: T=32.11 °C RH=61.26 % P=949.47 hPa Gas=18443 Ω[0m
+[0;32mI (21738) APP: raw=2593 mv=2231 R=4792Ω lux=187.5[0m
+[0;32mI (22038) APP: raw=2628 mv=2259 R=4608Ω lux=196.9[0m
+[0;32mI (22338) APP: raw=2626 mv=2258 R=4615Ω lux=196.6[0m
+[0;32mI (22628) BME680: T=32.15 °C RH=61.44 % P=949.77 hPa Gas=18575 Ω[0m
+[0;32mI (22638) APP: raw=2599 mv=2236 R=4758Ω lux=189.2[0m
+[0;32mI (22938) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (23238) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (23538) APP: raw=2595 mv=2233 R=4778Ω lux=188.2[0m
+[0;32mI (23768) BME680: T=32.18 °C RH=61.61 % P=950.05 hPa Gas=18894 Ω[0m
+[0;32mI (23838) APP: raw=2590 mv=2229 R=4805Ω lux=186.9[0m
+[0;32mI (24138) APP: raw=2583 mv=2223 R=4845Ω lux=185.0[0m
+[0;32mI (24438) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (24738) APP: raw=2599 mv=2236 R=4758Ω lux=189.2[0m
+[0;32mI (24908) BME680: T=32.22 °C RH=61.80 % P=950.22 hPa Gas=19015 Ω[0m
+[0;32mI (25038) APP: raw=2583 mv=2223 R=4845Ω lux=185.0[0m
+[0;32mI (25338) APP: raw=2515 mv=2168 R=5221Ω lux=168.5[0m
+[0;32mI (25638) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (25938) APP: raw=2654 mv=2280 R=4474Ω lux=204.4[0m
+[0;32mI (26048) BME680: T=32.25 °C RH=61.98 % P=950.46 hPa Gas=19225 Ω[0m
+[0;32mI (26128) TB_HTTP: status=200 len=0[0m
+[0;32mI (26238) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (26538) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (26838) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (27138) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (27188) BME680: T=32.28 °C RH=62.16 % P=950.70 hPa Gas=19422 Ω[0m
+[0;32mI (27438) APP: raw=2595 mv=2233 R=4778Ω lux=188.2[0m
+[0;32mI (27738) APP: raw=2633 mv=2263 R=4582Ω lux=198.3[0m
+[0;32mI (28038) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (28328) BME680: T=32.30 °C RH=62.31 % P=950.93 hPa Gas=19513 Ω[0m
+[0;32mI (28338) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (28638) APP: raw=2605 mv=2241 R=4726Ω lux=190.8[0m
+[0;32mI (28938) APP: raw=2598 mv=2235 R=4765Ω lux=188.9[0m
+[0;32mI (29238) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (29468) BME680: T=32.32 °C RH=62.43 % P=948.92 hPa Gas=19828 Ω[0m
+[0;32mI (29538) APP: raw=2623 mv=2255 R=4634Ω lux=195.5[0m
+[0;32mI (29838) APP: raw=2604 mv=2240 R=4732Ω lux=190.5[0m
+[0;32mI (30138) APP: raw=2588 mv=2227 R=4818Ω lux=186.3[0m
+[0;32mI (30438) APP: raw=2646 mv=2274 R=4512Ω lux=202.2[0m
+[0;32mI (30608) BME680: T=32.32 °C RH=61.53 % P=947.40 hPa Gas=20232 Ω[0m
+[0;32mI (30738) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (31038) APP: raw=2639 mv=2268 R=4550Ω lux=200.1[0m
+[0;32mI (31338) APP: raw=2512 mv=2166 R=5235Ω lux=167.9[0m
+[0;32mI (31638) APP: raw=2599 mv=2236 R=4758Ω lux=189.2[0m
+[0;32mI (31748) BME680: T=32.31 °C RH=59.21 % P=946.27 hPa Gas=20776 Ω[0m
+[0;32mI (31938) APP: raw=2495 mv=2152 R=5335Ω lux=164.0[0m
+[0;32mI (31968) TB_HTTP: status=200 len=0[0m
+[0;32mI (32238) APP: raw=2541 mv=2189 R=5075Ω lux=174.5[0m
+[0;32mI (32538) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (32838) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (32888) BME680: T=32.30 °C RH=56.61 % P=945.42 hPa Gas=21263 Ω[0m
+[0;32mI (33138) APP: raw=2670 mv=2293 R=4392Ω lux=209.1[0m
+[0;32mI (33438) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (33738) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;33mW (33888) BME680: set_op_mode err=-2[0m
+[0;32mI (34038) APP: raw=2630 mv=2261 R=4595Ω lux=197.6[0m
+[0;33mW (34048) BME680: get_data rs=-2 n=0[0m
+[0;32mI (34338) APP: raw=2585 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (34638) APP: raw=2674 mv=2296 R=4373Ω lux=210.3[0m
+[0;32mI (34938) APP: raw=2603 mv=2239 R=4739Ω lux=190.2[0m
+[0;32mI (35188) BME680: T=32.23 °C RH=51.93 % P=944.77 hPa Gas=20351 Ω[0m
+[0;32mI (35238) APP: raw=2543 mv=2191 R=5062Ω lux=175.1[0m
+[0;32mI (35538) APP: raw=2546 mv=2193 R=5048Ω lux=175.7[0m
+[0;32mI (35838) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (36138) APP: raw=2602 mv=2238 R=4745Ω lux=189.8[0m
+[0;32mI (36328) BME680: T=32.18 °C RH=49.58 % P=944.28 hPa Gas=21549 Ω[0m
+[0;32mI (36438) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (36738) APP: raw=2592 mv=2230 R=4798Ω lux=187.2[0m
+[0;32mI (37038) APP: raw=2593 mv=2231 R=4792Ω lux=187.5[0m
+[0;33mW (37328) BME680: set_op_mode err=-2[0m
+[0;32mI (37338) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;33mW (37458) BME680: get_data rs=-2 n=0[0m
+[0;31mE (37518) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (37518) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (37518) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (37638) APP: raw=2663 mv=2287 R=4429Ω lux=206.9[0m
+[0;32mI (37808) TB_HTTP: status=200 len=0[0m
+[0;32mI (37938) APP: raw=2495 mv=2152 R=5335Ω lux=164.0[0m
+[0;32mI (38238) APP: raw=2618 mv=2251 R=4660Ω lux=194.2[0m
+[0;33mW (38458) BME680: set_op_mode err=-2[0m
+[0;32mI (38538) APP: raw=2585 mv=2225 R=4831Ω lux=185.6[0m
+[0;33mW (38588) BME680: get_data rs=-2 n=0[0m
+[0;32mI (38838) APP: raw=2589 mv=2228 R=4811Ω lux=186.6[0m
+[0;32mI (39138) APP: raw=2629 mv=2260 R=4602Ω lux=197.3[0m
+[0;32mI (39438) APP: raw=2666 mv=2290 R=4410Ω lux=208.0[0m
+[0;33mW (39588) BME680: set_op_mode err=-2[0m
+[0;33mW (39718) BME680: get_data rs=-2 n=0[0m
+[0;32mI (39738) APP: raw=2522 mv=2174 R=5179Ω lux=170.2[0m
+[0;32mI (40038) APP: raw=2614 mv=2248 R=4680Ω lux=193.2[0m
+[0;32mI (40338) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (40638) APP: raw=2535 mv=2184 R=5110Ω lux=173.1[0m
+[0;33mW (40718) BME680: set_op_mode err=-2[0m
+[0;33mW (40848) BME680: get_data rs=-2 n=0[0m
+[0;32mI (40938) APP: raw=2671 mv=2294 R=4385Ω lux=209.5[0m
+[0;32mI (41238) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (41538) APP: raw=2591 mv=2229 R=4805Ω lux=186.9[0m
+[0;32mI (41838) APP: raw=2589 mv=2228 R=4811Ω lux=186.6[0m
+[0;33mW (41848) BME680: set_op_mode err=-2[0m
+[0;33mW (41978) BME680: get_data rs=-2 n=0[0m
+[0;32mI (42138) APP: raw=2593 mv=2231 R=4792Ω lux=187.5[0m
+[0;32mI (42438) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (42738) APP: raw=2649 mv=2276 R=4499Ω lux=202.9[0m
+[0;33mW (42978) BME680: set_op_mode err=-2[0m
+[0;32mI (43038) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;33mW (43108) BME680: get_data rs=-2 n=0[0m
+[0;32mI (43338) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (43638) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (43638) TB_HTTP: status=200 len=0[0m
+[0;32mI (43938) APP: raw=2637 mv=2266 R=4563Ω lux=199.4[0m
+[0;33mW (44108) BME680: set_op_mode err=-2[0m
+[0;32mI (44238) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;33mW (44238) BME680: get_data rs=-2 n=0[0m
+[0;32mI (44538) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (44838) APP: raw=2591 mv=2229 R=4805Ω lux=186.9[0m
+[0;32mI (45138) APP: raw=2635 mv=2265 R=4570Ω lux=199.0[0m
+[0;33mW (45238) BME680: set_op_mode err=-2[0m
+[0;33mW (45368) BME680: get_data rs=-2 n=0[0m
+[0;32mI (45438) APP: raw=2645 mv=2273 R=4518Ω lux=201.8[0m
+[0;32mI (45738) APP: raw=2531 mv=2181 R=5131Ω lux=172.2[0m
+[0;32mI (46038) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (46338) APP: raw=2585 mv=2225 R=4831Ω lux=185.6[0m
+[0;33mW (46368) BME680: set_op_mode err=-2[0m
+[0;33mW (46498) BME680: get_data rs=-2 n=0[0m
+[0;32mI (46638) APP: raw=2647 mv=2275 R=4505Ω lux=202.6[0m
+[0;32mI (46938) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (47238) APP: raw=2593 mv=2231 R=4792Ω lux=187.5[0m
+[0;33mW (47498) BME680: set_op_mode err=-2[0m
+[0;32mI (47538) APP: raw=2613 mv=2247 R=4686Ω lux=192.8[0m
+[0;33mW (47628) BME680: get_data rs=-2 n=0[0m
+[0;32mI (47838) APP: raw=2608 mv=2243 R=4712Ω lux=191.5[0m
+[0;32mI (48138) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (48438) APP: raw=2651 mv=2278 R=4486Ω lux=203.6[0m

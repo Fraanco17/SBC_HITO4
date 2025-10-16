@@ -1,0 +1,1026 @@
+	��ѹesp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boo�ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF GIT-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Oct 15 2025 11:52:58[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=284d8h (165080) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00038500 vaddr=3ff80000 size=00004h (     4) load[0m
+[0;32mI (161) esp_image: segment 2: paddr=0003850c vaddr=3ffb0000 size=03f68h ( 16232) load[0m
+[0;32mI (173) esp_image: segment 3: paddr=0003c47c vaddr=40080000 size=03b9ch ( 15260) load[0m
+[0;32mI (181) esp_image: segment 4: paddr=00040020 vaddr=400d0020 size=a78f0h (686320) map[0m
+[0;32mI (419) esp_image: segment 5: paddr=000e7918 vaddr=40083b9c size=14cb0h ( 85168) load[0m
+[0;32mI (465) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (465) boot: Disabling RNG early entropy source...[0m
+[0;32mI (477) cpu_start: Multicore app[0m
+[0;32mI (485) cpu_start: Pro cpu start user code[0m
+[0;32mI (485) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (485) app_init: Application information:[0m
+[0;32mI (488) app_init: Project name:     app-template[0m
+[0;32mI (493) app_init: App version:      1[0m
+[0;32mI (498) app_init: Compile time:     Oct 15 2025 11:52:49[0m
+[0;32mI (504) app_init: ELF file SHA256:  b053e14a1...[0m
+[0;32mI (509) app_init: ESP-IDF:          GIT-NOTFOUND[0m
+[0;32mI (514) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (519) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (524) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (529) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (536) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (542) heap_init: At 3FFB87E0 len 00027820 (158 KiB): DRAM[0m
+[0;32mI (548) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (555) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (561) heap_init: At 4009884C len 000077B4 (29 KiB): IRAM[0m
+[0;32mI (569) spi_flash: detected chip: generic[0m
+[0;32mI (572) spi_flash: flash io: dio[0m
+[0;33mW (576) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (588) main_task: Started on CPU0[0m
+[0;32mI (598) main_task: Calling app_main()[0m
+[0;32mI (638) wifi:wifi driver task: 3ffc0868, prio:23, stack:6656, core=0[0m
+[0;32mI (648) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (648) wifi:wifi certification version: v7.0[0m
+[0;32mI (648) wifi:config NVS flash: enabled[0m
+[0;32mI (648) wifi:config nano formating: disabled[0m
+[0;32mI (658) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (658) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (668) wifi:Init management short buffer num: 32[0m
+[0;32mI (668) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (678) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (678) wifi:Init static rx buffer num: 10[0m
+[0;32mI (678) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (688) wifi_init: rx ba win: 6[0m
+[0;32mI (688) wifi_init: accept mbox: 6[0m
+[0;32mI (688) wifi_init: tcpip mbox: 32[0m
+[0;32mI (698) wifi_init: udp mbox: 6[0m
+[0;32mI (698) wifi_init: tcp mbox: 6[0m
+[0;32mI (708) wifi_init: tcp tx win: 5760[0m
+[0;32mI (708) wifi_init: tcp rx win: 5760[0m
+[0;32mI (708) wifi_init: tcp mss: 1440[0m
+[0;32mI (718) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (718) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (728) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (808) wifi:mode : sta (24:0a:c4:5f:da:64)[0m
+[0;32mI (808) wifi:enable tsf[0m
+[0;32mI (818) wifi:new:<2,0>, old:<1,0>, ap:<255,255>, sta:<2,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (818) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (828) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (858) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (5438) wifi:state: run -> init (0xc0)[0m
+[0;32mI (5448) wifi:new:<2,0>, old:<2,0>, ap:<255,255>, sta:<2,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;31mE (15808) APP: No se obtuvo IP en 15s[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x400d8e4d
+file: "./main/main.c" line 483
+func: app_main
+expression: connect_wifi()
+
+abort() was called at PC 0x4008a6df on core 0
+
+
+Backtrace: 0x40081b5a:0x3ffba9d0 0x4008a6e9:0x3ffba9f0 0x400924e5:0x3ffbaa10 0x4008a6df:0x3ffbaa80 0x400d8e4d:0x3ffbaab0 0x40175877:0x3ffbaae0 0x4008b235:0x3ffbab10
+
+
+
+
+ELF file SHA256: b053e14a1
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF GIT-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Oct 15 2025 11:52:58[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=284d8h (165080) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00038500 vaddr=3ff80000 size=00004h (     4) load[0m
+[0;32mI (161) esp_image: segment 2: paddr=0003850c vaddr=3ffb0000 size=03f68h ( 16232) load[0m
+[0;32mI (173) esp_image: segment 3: paddr=0003c47c vaddr=40080000 size=03b9ch ( 15260) load[0m
+[0;32mI (182) esp_image: segment 4: paddr=00040020 vaddr=400d0020 size=a78f0h (686320) map[0m
+[0;32mI (419) esp_image: segment 5: paddr=000e7918 vaddr=40083b9c size=14cb0h ( 85168) load[0m
+[0;32mI (465) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (465) boot: Disabling RNG early entropy source...[0m
+[0;32mI (477) cpu_start: Multicore app[0m
+[0;32mI (485) cpu_start: Pro cpu start user code[0m
+[0;32mI (485) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (486) app_init: Application information:[0m
+[0;32mI (488) app_init: Project name:     app-template[0m
+[0;32mI (494) app_init: App version:      1[0m
+[0;32mI (498) app_init: Compile time:     Oct 15 2025 11:52:49[0m
+[0;32mI (504) app_init: ELF file SHA256:  b053e14a1...[0m
+[0;32mI (509) app_init: ESP-IDF:          GIT-NOTFOUND[0m
+[0;32mI (515) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (519) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (524) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (529) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (537) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (542) heap_init: At 3FFB87E0 len 00027820 (158 KiB): DRAM[0m
+[0;32mI (549) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (555) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (561) heap_init: At 4009884C len 000077B4 (29 KiB): IRAM[0m
+[0;32mI (569) spi_flash: detected chip: generic[0m
+[0;32mI (572) spi_flash: flash io: dio[0m
+[0;33mW (576) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (588) main_task: Started on CPU0[0m
+[0;32mI (598) main_task: Calling app_main()[0m
+[0;32mI (638) wifi:wifi driver task: 3ffc0868, prio:23, stack:6656, core=0[0m
+[0;32mI (648) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (648) wifi:wifi certification version: v7.0[0m
+[0;32mI (648) wifi:config NVS flash: enabled[0m
+[0;32mI (648) wifi:config nano formating: disabled[0m
+[0;32mI (658) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (658) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (668) wifi:Init management short buffer num: 32[0m
+[0;32mI (668) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (678) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (678) wifi:Init static rx buffer num: 10[0m
+[0;32mI (678) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (688) wifi_init: rx ba win: 6[0m
+[0;32mI (688) wifi_init: accept mbox: 6[0m
+[0;32mI (688) wifi_init: tcpip mbox: 32[0m
+[0;32mI (698) wifi_init: udp mbox: 6[0m
+[0;32mI (698) wifi_init: tcp mbox: 6[0m
+[0;32mI (708) wifi_init: tcp tx win: 5760[0m
+[0;32mI (708) wifi_init: tcp rx win: 5760[0m
+[0;32mI (708) wifi_init: tcp mss: 1440[0m
+[0;32mI (718) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (718) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (728) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (808) wifi:mode : sta (24:0a:c4:5f:da:64)[0m
+[0;32mI (808) wifi:enable tsf[0m
+[0;32mI (818) wifi:new:<2,0>, old:<1,0>, ap:<255,255>, sta:<2,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (818) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (838) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (848) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (868) wifi:connected with Laurita, aid = 4, channel 2, BW20, bssid = fe:b3:bc:f8:b5:8d[0m
+[0;32mI (878) wifi:security: WPA2-PSK, phy: bgn, rssi: -49[0m
+[0;32mI (878) wifi:pm start, type: 1[0m
+
+[0;32mI (878) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+I (968) wifi:AP's beacon interval = 102400 us, DTIM period = 3
+[0;32mI (1888) esp_netif_handlers: sta ip: 192.168.137.24, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;32mI (1888) APP: Wi-Fi conectado y con IP[0m
+[0;32mI (1888) I2C: Escaneando bus I2C...[0m
+[0;31mE (1918) BME680: bme68x_init err=-2[0m
+[0;32mI (1928) APP: ADC calibrado OK[0m
+[0;32mI (1928) APP: raw=2505 mv=2160 R=5278Ω lux=166.2[0m
+[0;32mI (1938) main_task: Returned from app_main()[0m
+[0;32mI (2228) APP: raw=2485 mv=2144 R=5392Ω lux=161.8[0m
+[0;32mI (2528) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (2668) TB_HTTP: status=200 len=0[0m
+[0;32mI (2828) APP: raw=2498 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (3128) APP: raw=2495 mv=2152 R=5335Ω lux=164.0[0m
+[0;32mI (3428) APP: raw=2525 mv=2176 R=5165Ω lux=170.7[0m
+[0;31mE (3628) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (3628) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;32mI (3638) wifi:[0;31mE (3638) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m[0m
+<ba-add>idx:0 (ifx:0, fe:b3:bc:f8:b5:8d), tid:0, ssn:16, winSize:64
+[0;32mI (3728) APP: raw=2507 mv=2162 R=5264Ω lux=166.8[0m
+[0;32mI (4028) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (4328) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (4628) APP: raw=2490 mv=2148 R=5363Ω lux=162.9[0m
+[0;32mI (4928) APP: raw=2512 mv=2166 R=5235Ω lux=167.9[0m
+[0;32mI (5228) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (5528) APP: raw=2502 mv=2158 R=5292Ω lux=165.7[0m
+[0;32mI (5828) APP: raw=2500 mv=2156 R=5306Ω lux=165.1[0m
+[0;32mI (6128) APP: raw=2502 mv=2158 R=5292Ω lux=165.7[0m
+[0;32mI (6428) APP: raw=2502 mv=2158 R=5292Ω lux=165.7[0m
+[0;32mI (6728) APP: raw=2502 mv=2158 R=5292Ω lux=165.7[0m
+[0;32mI (7028) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (7328) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (7628) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (7928) APP: raw=2502 mv=2158 R=5292Ω lux=165.7[0m
+[0;32mI (8228) APP: raw=2506 mv=2161 R=5271Ω lux=166.5[0m
+[0;32mI (8528) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (8828) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (8978) TB_HTTP: status=200 len=0[0m
+[0;32mI (9128) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;32mI (9428) APP: raw=2500 mv=2156 R=5306Ω lux=165.1[0m
+[0;32mI (9728) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;32mI (10028) APP: raw=2505 mv=2160 R=5278Ω lux=166.2[0m
+[0;32mI (10328) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (10628) APP: raw=2489 mv=2147 R=5370Ω lux=162.6[0m
+[0;32mI (10928) APP: raw=2498 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (11228) APP: raw=2495 mv=2152 R=5335Ω lux=164.0[0m
+[0;32mI (11528) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (11828) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (12128) APP: raw=2512 mv=2166 R=5235Ω lux=167.9[0m
+[0;32mI (12428) APP: raw=2500 mv=2156 R=5306Ω lux=165.1[0m
+[0;32mI (12728) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (13028) APP: raw=2502 mv=2158 R=5292Ω lux=165.7[0m
+[0;32mI (13328) APP: raw=2495 mv=2152 R=5335Ω lux=164.0[0m
+[0;32mI (13628) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (13928) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;32mI (14228) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (14528) APP: raw=2498 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (14808) TB_HTTP: status=200 len=0[0m
+[0;32mI (14828) APP: raw=2487 mv=2146 R=5377Ω lux=162.4[0m
+[0;32mI (15128) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (15428) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (15728) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (16028) APP: raw=2507 mv=2162 R=5264Ω lux=166.8[0m
+[0;32mI (16328) APP: raw=2483 mv=2142 R=5406Ω lux=161.3[0m
+[0;32mI (16628) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (16928) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (17228) APP: raw=2506 mv=2161 R=5271Ω lux=166.5[0m
+[0;32mI (17528) APP: raw=2506 mv=2161 R=5271Ω lux=166.5[0m
+[0;32mI (17828) APP: raw=2505 mv=2160 R=5278Ω lux=166.2[0m
+[0;32mI (18128) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (18428) APP: raw=2491 mv=2149 R=5356Ω lux=163.2[0m
+[0;32mI (18728) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (19028) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;32mI (19328) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (19628) APP: raw=2534 mv=2183 R=5117Ω lux=172.8[0m
+[0;32mI (19928) APP: raw=2507 mv=2162 R=5264Ω lux=166.8[0m
+[0;32mI (20228) APP: raw=2500 mv=2156 R=5306Ω lux=165.1[0m
+[0;32mI (20468) TB_HTTP: status=200 len=0[0m
+[0;32mI (20528) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;31mE (20648) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (20648) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (20658) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (20828) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;32mI (21128) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (21428) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;32mI (21728) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (22028) APP: raw=2502 mv=2158 R=5292Ω lux=165.7[0m
+[0;32mI (22328) APP: raw=2498 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (22628) APP: raw=2508 mv=2163 R=5257Ω lux=167.0[0m
+[0;32mI (22928) APP: raw=2500 mv=2156 R=5306Ω lux=165.1[0m
+[0;32mI (23228) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (23528) APP: raw=2489 mv=2147 R=5370Ω lux=162.6[0m
+[0;32mI (23828) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (24128) APP: raw=2498 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (24428) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (24728) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;32mI (25028) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (25328) APP: raw=2494 mv=2151 R=5342Ω lux=163.7[0m
+[0;32mI (25628) APP: raw=2500 mv=2156 R=5306Ω lux=165.1[0m
+[0;32mI (25928) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (26228) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (26478) TB_HTTP: status=200 len=0[0m
+[0;32mI (26528) APP: raw=2491 mv=2149 R=5356Ω lux=163.2[0m
+[0;32mI (26828) APP: raw=2489 mv=2147 R=5370Ω lux=162.6[0m
+[0;32mI (27128) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (27428) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (27728) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (28028) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (28328) APP: raw=2502 mv=2158 R=5292Ω lux=165.7[0m
+[0;32mI (28628) APP: raw=2493 mv=2150 R=5349Ω lux=163.5[0m
+[0;32mI (28928) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (29228) APP: raw=2502 mv=2158 R=5292Ω lux=165.7[0m
+[0;32mI (29528) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (29828) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (30128) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (30428) APP: raw=2498 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (30728) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (31028) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (31328) APP: raw=2495 mv=2152 R=5335Ω lux=164.0[0m
+[0;32mI (31628) APP: raw=2498 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (31928) APP: raw=2495 mv=2152 R=5335Ω lux=164.0[0m
+[0;32mI (32228) APP: raw=2509 mv=2163 R=5257Ω lux=167.0[0m
+[0;32mI (32308) TB_HTTP: status=200 len=0[0m
+[0;32mI (32528) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (32828) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;32mI (33128) APP: raw=2510 mv=2164 R=5250Ω lux=167.3[0m
+[0;32mI (33428) APP: raw=2507 mv=2162 R=5264Ω lux=166.8[0m
+[0;32mI (33728) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (34028) APP: raw=2512 mv=2166 R=5235Ω lux=167.9[0m
+[0;32mI (34328) APP: raw=2518 mv=2171 R=5200Ω lux=169.3[0m
+[0;32mI (34628) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (34928) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (35228) APP: raw=2507 mv=2162 R=5264Ω lux=166.8[0m
+[0;32mI (35528) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (35828) APP: raw=2502 mv=2158 R=5292Ω lux=165.7[0m
+[0;32mI (36128) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (36428) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;32mI (36728) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (37028) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (37328) APP: raw=2479 mv=2139 R=5428Ω lux=160.5[0m
+[0;31mE (37538) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (37548) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (37548) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (37628) APP: raw=2486 mv=2145 R=5385Ω lux=162.1[0m
+[0;32mI (37928) APP: raw=2486 mv=2145 R=5385Ω lux=162.1[0m
+[0;32mI (38148) TB_HTTP: status=200 len=0[0m
+[0;32mI (38228) APP: raw=2489 mv=2147 R=5370Ω lux=162.6[0m
+[0;32mI (38528) APP: raw=2495 mv=2152 R=5335Ω lux=164.0[0m
+[0;32mI (38828) APP: raw=2503 mv=2159 R=5285Ω lux=165.9[0m
+[0;32mI (39128) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (39428) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (39728) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;32mI (40028) APP: raw=2509 mv=2163 R=5257Ω lux=167.0[0m
+[0;32mI (40328) APP: raw=2505 mv=2160 R=5278Ω lux=166.2[0m
+[0;32mI (40628) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (40928) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;32mI (41228) APP: raw=2501 mv=2157 R=5299Ω lux=165.4[0m
+[0;32mI (41528) APP: raw=2510 mv=2164 R=5250Ω lux=167.3[0m
+[0;32mI (41828) APP: raw=2494 mv=2151 R=5342Ω lux=163.7[0m
+[0;32mI (42128) APP: raw=2497 mv=2154 R=5320Ω lux=164.5[0m
+[0;32mI (42428) APP: raw=2505 mv=2160 R=5278Ω lux=166.2[0m
+[0;32mI (42728) APP: raw=2499 mv=2155 R=5313Ω lux=164.8[0m
+[0;32mI (43028) APP: raw=2505 mv=2160 R=5278Ω lux=166.2[0m
+[0;32mI (43328) APP: raw=2505 mv=2160 R=5278Ω lux=166.2[0m
+[0;32mI (43628) APP: raw=2512 mv=2166 R=5235Ω lux=167.9[0m
+[0;32mI (43928) APP: raw=2509 mv=2163 R=5257Ω lux=167.0[0m
+[0;32mI (43988) TB_HTTP: status=200 len=0[0m
+[0;32mI (44228) APP: raw=2511 mv=2165 R=5242Ω lux=167.6[0m
+[0;32mI (44528) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (44828) APP: raw=2496 mv=2153 R=5327Ω lux=164.3[0m
+[0;32mI (45128) APP: raw=2457 mv=2121 R=5559Ω lux=155.8[0m
+[0;32mI (45428) APP: raw=1827 mv=1614 R=10446Ω lux=70.8[0m
+[0;32mI (45728) APP: raw=1127 mv=1050 R=21429Ω lux=28.8[0m
+[0;32mI (46028) APP: raw=1130 mv=1052 R=21369Ω lux=28.9[0m
+[0;32mI (46328) APP: raw=1136 mv=1057 R=21220Ω lux=29.2[0m
+[0;32mI (46628) APP: raw=1131 mv=1053 R=21339Ω lux=29.0[0m
+[0;32mI (46928) APP: raw=1126 mv=1049 R=21459Ω lux=28.8[0m
+[0;32mI (47228) APP: raw=1131 mv=1053 R=21339Ω lux=29.0[0m
+[0;32mI (47528) APP: raw=1149 mv=1068 R=20899Ω lux=29.8[0m
+[0;32mI (47828) APP: raw=1152 mv=1070 R=20841Ω lux=29.9[0m
+[0;32mI (48128) APP: raw=2005 mv=1757 R=8782Ω lux=87.9[0m
+[0;32mI (48428) APP: raw=1648 mv=1470 R=12449Ω lux=56.9[0m
+[0;32mI (48728) APP: raw=914 mv=878 R=27585Ω lux=21.0[0m
+[0;32mI (49028) APP: raw=890 mv=859 R=28417Ω lux=20.3[0m
+[0;32mI (49328) APP: raw=907 mv=873 R=27801Ω lux=20.8[0m
+[0;32mI (49628) APP: raw=903 mv=869 R=27975Ω lux=20.7[0m
+[0;32mI (49828) TB_HTTP: status=200 len=0[0m
+[0;32mI (49928) APP: raw=2473 mv=2134 R=5464Ω lux=159.2[0m
+[0;32mI (50228) APP: raw=2539 mv=2188 R=5082Ω lux=174.2[0m
+[0;32mI (50528) APP: raw=898 mv=865 R=28150Ω lux=20.5[0m
+[0;32mI (50828) APP: raw=1403 mv=1272 R=15943Ω lux=41.7[0m
+[0;32mI (51128) APP: raw=912 mv=877 R=27628Ω lux=21.0[0m
+[0;32mI (51428) APP: raw=857 mv=832 R=29663Ω lux=19.2[0m
+[0;32mI (51728) APP: raw=857 mv=832 R=29663Ω lux=19.2[0m
+[0;32mI (52028) APP: raw=893 mv=861 R=28328Ω lux=20.3[0m
+[0;32mI (52328) APP: raw=2039 mv=1785 R=8487Ω lux=91.8[0m
+[0;32mI (52628) APP: raw=875 mv=847 R=28961Ω lux=19.8[0m
+[0;32mI (52928) APP: raw=765 mv=758 R=33536Ω lux=16.5[0m
+[0;32mI (53228) APP: raw=655 mv=670 R=39254Ω lux=13.5[0m
+[0;32mI (53528) APP: raw=643 mv=660 R=40000Ω lux=13.2[0m
+[0;32mI (53828) APP: raw=622 mv=643 R=41322Ω lux=12.7[0m
+[0;31mE (53828) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (53828) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (53838) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (54128) APP: raw=688 mv=696 R=37414Ω lux=14.4[0m
+[0;32mI (54428) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (54728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (55028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (55328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (55628) APP: raw=2550 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (55658) TB_HTTP: status=200 len=0[0m
+[0;32mI (55928) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (56228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (56528) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (56828) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (57128) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (57428) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (57728) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (58028) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (58328) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (58628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (58928) APP: raw=2549 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (59228) APP: raw=2550 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (59528) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (59828) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (60128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (60428) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (60728) APP: raw=2549 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (61028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (61328) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (61498) TB_HTTP: status=200 len=0[0m
+[0;32mI (61628) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (61928) APP: raw=2548 mv=2195 R=5034Ω lux=176.3[0m
+[0;32mI (62228) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (62528) APP: raw=2546 mv=2193 R=5048Ω lux=175.7[0m
+[0;32mI (62828) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (63128) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (63428) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (63728) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (64028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (64328) APP: raw=2549 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (64628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (64928) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (65228) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (65528) APP: raw=2549 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (65828) APP: raw=2549 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (66128) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (66428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (66728) APP: raw=2553 mv=2199 R=5007Ω lux=177.5[0m
+[0;32mI (67028) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (67328) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (67338) TB_HTTP: status=200 len=0[0m
+[0;32mI (67628) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (67928) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (68228) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (68528) APP: raw=2549 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (68828) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (69128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (69428) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (69728) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (70028) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (70328) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (70628) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;31mE (70708) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (70708) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (70718) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (70928) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (71228) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (71528) APP: raw=2541 mv=2189 R=5075Ω lux=174.5[0m
+[0;32mI (71828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (72128) APP: raw=2553 mv=2199 R=5007Ω lux=177.5[0m
+[0;32mI (72428) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (72728) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (73028) APP: raw=2586 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (73168) TB_HTTP: status=200 len=0[0m
+[0;32mI (73328) APP: raw=2553 mv=2199 R=5007Ω lux=177.5[0m
+[0;32mI (73628) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (73928) APP: raw=2550 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (74228) APP: raw=2553 mv=2199 R=5007Ω lux=177.5[0m
+[0;32mI (74528) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (74828) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (75128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (75428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (75728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (76028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (76328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (76628) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (76928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (77228) APP: raw=2550 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (77528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (77828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (78128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (78428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (78728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (79008) TB_HTTP: status=200 len=0[0m
+[0;32mI (79028) APP: raw=2547 mv=2194 R=5041Ω lux=176.0[0m
+[0;32mI (79328) APP: raw=2547 mv=2194 R=5041Ω lux=176.0[0m
+[0;32mI (79628) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (79928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (80228) APP: raw=2550 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (80528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (80828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (81128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (81428) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (81728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (82028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (82328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (82628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (82928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (83228) APP: raw=2582 mv=2222 R=4851Ω lux=184.7[0m
+[0;32mI (83528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (83828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (84128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (84428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (84728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (84848) TB_HTTP: status=200 len=0[0m
+[0;32mI (85028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (85328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (85628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (85928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (86228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (86528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (86828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (87128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (87428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;31mE (87618) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (87618) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (87628) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (87728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (88028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (88328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (88628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (88928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (89228) APP: raw=2592 mv=2230 R=4798Ω lux=187.2[0m
+[0;32mI (89528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (89828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (90128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (90428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (90688) TB_HTTP: status=200 len=0[0m
+[0;32mI (90728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (91028) APP: raw=2545 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (91328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (91628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (91928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (92228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (92528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (92828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (93128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (93428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (93728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (94028) APP: raw=2581 mv=2221 R=4858Ω lux=184.3[0m
+[0;32mI (94328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (94628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (94928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (95228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (95528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (95828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (96128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (96428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (96518) TB_HTTP: status=200 len=0[0m
+[0;32mI (96728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (97028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (97328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (97628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (97928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (98228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (98528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (98828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (99128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (99428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (99728) APP: raw=2581 mv=2221 R=4858Ω lux=184.3[0m
+[0;32mI (100028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (100328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (100628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (100928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (101228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (101528) APP: raw=2634 mv=2264 R=4576Ω lux=198.7[0m
+[0;32mI (101828) APP: raw=2582 mv=2222 R=4851Ω lux=184.7[0m
+[0;32mI (102128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (102428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (102728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (103028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (103328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (103628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (103928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;31mE (104218) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (104218) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;32mI (104218) TB_HTTP: status=200 len=0[0m
+[0;32mI (104228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;31mE (104228) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (104528) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (104828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (105128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (105428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (105728) APP: raw=2553 mv=2199 R=5007Ω lux=177.5[0m
+[0;32mI (106028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (106328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (106628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (106928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (107228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (107528) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (107828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (108128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (108428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (108728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (109028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (109328) APP: raw=2535 mv=2184 R=5110Ω lux=173.1[0m
+[0;32mI (109628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (109928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (110038) TB_HTTP: status=200 len=0[0m
+[0;32mI (110228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (110528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (110828) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (111128) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (111428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (111728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (112028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (112328) APP: raw=2556 mv=2201 R=4993Ω lux=178.1[0m
+[0;32mI (112628) APP: raw=2543 mv=2191 R=5062Ω lux=175.1[0m
+[0;32mI (112928) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (113228) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (113528) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (113828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (114128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (114428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (114728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (115028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (115328) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (115628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (115928) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (116228) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (116528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (116828) APP: raw=2553 mv=2199 R=5007Ω lux=177.5[0m
+[0;32mI (117128) APP: raw=2556 mv=2201 R=4993Ω lux=178.1[0m
+[0;32mI (117428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (117718) TB_HTTP: status=200 len=0[0m
+[0;32mI (117728) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (118028) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (118328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (118628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (118928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (119228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (119528) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (119828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (120128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (120428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (120728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (121028) APP: raw=2553 mv=2199 R=5007Ω lux=177.5[0m
+[0;31mE (121108) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (121108) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (121118) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (121328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (121628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (121928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (122228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (122528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (122828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (123128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (123428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (123568) TB_HTTP: status=200 len=0[0m
+[0;32mI (123728) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (124028) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (124328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (124628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (124928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (125228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (125528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (125828) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (126128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (126428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (126728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (127028) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (127328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (127628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (127928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (128228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (128528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (128828) APP: raw=2547 mv=2194 R=5041Ω lux=176.0[0m
+[0;32mI (129128) APP: raw=2545 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (129388) TB_HTTP: status=200 len=0[0m
+[0;32mI (129428) APP: raw=2553 mv=2199 R=5007Ω lux=177.5[0m
+[0;32mI (129728) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (130028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (130328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (130628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (130928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (131228) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (131528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (131828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (132128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (132428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (132728) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (133028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (133328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (133628) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (133928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (134228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (134528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (134828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (135128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (135228) TB_HTTP: status=200 len=0[0m
+[0;32mI (135428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (135728) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (136028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (136328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (136628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (136928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (137228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (137528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (137828) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;31mE (137988) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (137988) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (137998) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (138128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (138428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (138728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (139028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (139328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (139628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (139928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (140228) APP: raw=2517 mv=2170 R=5207Ω lux=169.0[0m
+[0;32mI (140528) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (140828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (141058) TB_HTTP: status=200 len=0[0m
+[0;32mI (141128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (141428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (141728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (142028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (142328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (142628) APP: raw=2517 mv=2170 R=5207Ω lux=169.0[0m
+[0;32mI (142928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (143228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (143528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (143828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (144128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (144428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (144728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (145028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (145328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (145628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (145928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (146228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (146528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (146828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (147128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (147428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (147728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (148028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (148328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (148628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (148928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (149228) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (149358) TB_HTTP: status=200 len=0[0m
+[0;32mI (149528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (149828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (150128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (150428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (150728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (151028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (151328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (151628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (151928) APP: raw=2583 mv=2223 R=4845Ω lux=185.0[0m
+[0;32mI (152228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (152528) APP: raw=2581 mv=2221 R=4858Ω lux=184.3[0m
+[0;32mI (152828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (153128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (153428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (153728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;31mE (153988) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (153988) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (153998) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (154028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (154328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (154628) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (154928) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (155198) TB_HTTP: status=200 len=0[0m
+[0;32mI (155228) APP: raw=2583 mv=2223 R=4845Ω lux=185.0[0m
+[0;32mI (155528) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (155828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (156128) APP: raw=2582 mv=2222 R=4851Ω lux=184.7[0m
+[0;32mI (156428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (156728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (157028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (157328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (157628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (157928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (158228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (158528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (158828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (159128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (159428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (159728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (160028) APP: raw=2586 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (160328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (160628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (160928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (161038) TB_HTTP: status=200 len=0[0m
+[0;32mI (161228) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (161528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (161828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (162128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (162428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (162728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (163028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (163328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (163628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (163928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (164228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (164528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (164828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (165128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (165428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (165728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (166028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (166328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (166628) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (166928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (167228) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (167528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (167798) TB_HTTP: status=200 len=0[0m
+[0;32mI (167828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (168128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (168428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (168728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (169028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (169328) APP: raw=2585 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (169628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (169928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (170228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (170528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (170828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (171128) APP: raw=2594 mv=2232 R=4785Ω lux=187.9[0m
+[0;31mE (171178) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (171178) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (171178) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (171428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (171728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (172028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (172328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (172628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (172928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (173228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (173528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (173638) TB_HTTP: status=200 len=0[0m
+[0;32mI (173828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (174128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (174428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (174728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (175028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (175328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (175628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (175928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (176228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (176528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (176828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (177128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (177428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (177728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (178028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (178328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (178628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (178928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (179228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (179528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (179768) TB_HTTP: status=200 len=0[0m
+[0;32mI (179828) APP: raw=2582 mv=2222 R=4851Ω lux=184.7[0m
+[0;32mI (180128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (180428) APP: raw=2583 mv=2223 R=4845Ω lux=185.0[0m
+[0;32mI (180728) APP: raw=2581 mv=2221 R=4858Ω lux=184.3[0m
+[0;32mI (181028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (181328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (181628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (181928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (182228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (182528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (182828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (183128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (183428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (183728) APP: raw=2585 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (184028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (184328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (184628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (184928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (185228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (185528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (185608) TB_HTTP: status=200 len=0[0m
+[0;32mI (185828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (186128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (186428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (186728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (187028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (187328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (187628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (187928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;31mE (188068) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (188068) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (188078) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (188228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (188528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (188828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (189128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (189428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (189728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (190028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (190328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (190628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (190928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (191228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (191448) TB_HTTP: status=200 len=0[0m
+[0;32mI (191528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (191828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (192128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (192428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (192728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (193028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (193328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (193628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (193928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (194228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (194528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (194828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (195128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (195428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (195728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (196028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (196328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (196628) APP: raw=2613 mv=2247 R=4686Ω lux=192.8[0m
+[0;32mI (196928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (197228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (197278) TB_HTTP: status=200 len=0[0m
+[0;32mI (197528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (197828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (198128) APP: raw=2585 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (198428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (198728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (199028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (199328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (199628) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (199928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (200228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (200528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (200828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (201128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (201428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (201728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (202028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (202328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (202628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (202928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (203228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (203288) TB_HTTP: status=200 len=0[0m
+[0;32mI (203528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (203828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (204128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;31mE (204348) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (204348) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (204358) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (204428) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (204728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (205028) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (205328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (205628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (205928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (206228) APP: raw=2598 mv=2235 R=4765Ω lux=188.9[0m
+[0;32mI (206528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (206828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (207128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (207428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (207728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (208028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (208328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (208628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (208928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (209228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (209528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (209828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (210128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (210428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (210728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (210798) TB_HTTP: status=200 len=0[0m
+[0;32mI (211028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (211328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (211628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (211928) APP: raw=2587 mv=2226 R=4825Ω lux=185.9[0m
+[0;32mI (212228) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (212528) APP: raw=2584 mv=2224 R=4838Ω lux=185.3[0m
+[0;32mI (212828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (213128) APP: raw=2581 mv=2221 R=4858Ω lux=184.3[0m
+[0;32mI (213428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (213728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (214028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (214328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (214628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (214928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (215228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (215528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (215828) APP: raw=2556 mv=2201 R=4993Ω lux=178.1[0m
+[0;32mI (216128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (216428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (216638) TB_HTTP: status=200 len=0[0m
+[0;32mI (216728) APP: raw=2581 mv=2221 R=4858Ω lux=184.3[0m
+[0;32mI (217028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (217328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (217628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (217928) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (218228) APP: raw=2585 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (218528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (218828) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (219128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (219428) APP: raw=2553 mv=2199 R=5007Ω lux=177.5[0m
+[0;32mI (219728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (220028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (220328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (220628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (220928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (221228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;31mE (221248) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (221248) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (221248) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (221528) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (221828) APP: raw=2586 mv=2225 R=4831Ω lux=185.6[0m
+[0;32mI (222128) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (222428) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (222478) TB_HTTP: status=200 len=0[0m
+[0;32mI (222728) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (223028) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (223328) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (223628) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (223928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (224228) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m

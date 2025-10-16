@@ -1,0 +1,479 @@
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF GIT-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Oct 15 2025 11:52:58[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (35) boot: chip revision: v1.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=285f8h (165368) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00038620 vaddr=3ff80000 size=00004h (     4) load[0m
+[0;32mI (161) esp_image: segment 2: paddr=0003862c vaddr=3ffb0000 size=03f68h ( 16232) load[0m
+[0;32mI (173) esp_image: segment 3: paddr=0003c59c vaddr=40080000 size=03a7ch ( 14972) load[0m
+[0;32mI (181) esp_image: segment 4: paddr=00040020 vaddr=400d0020 size=a7a10h (686608) map[0m
+[0;32mI (419) esp_image: segment 5: paddr=000e7a38 vaddr=40083a7c size=14dd0h ( 85456) load[0m
+[0;32mI (465) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (465) boot: Disabling RNG early entropy source...[0m
+[0;32mI (477) cpu_start: Multicore app[0m
+[0;32mI (485) cpu_start: Pro cpu start user code[0m
+[0;32mI (486) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (486) app_init: Application information:[0m
+[0;32mI (488) app_init: Project name:     app-template[0m
+[0;32mI (494) app_init: App version:      1[0m
+[0;32mI (498) app_init: Compile time:     Oct 15 2025 11:52:49[0m
+[0;32mI (504) app_init: ELF file SHA256:  dc0dfc5a2...[0m
+[0;32mI (509) app_init: ESP-IDF:          GIT-NOTFOUND[0m
+[0;32mI (515) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (519) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (524) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (529) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (537) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (542) heap_init: At 3FFB87E0 len 00027820 (158 KiB): DRAM[0m
+[0;32mI (549) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (555) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (562) heap_init: At 4009884C len 000077B4 (29 KiB): IRAM[0m
+[0;32mI (569) spi_flash: detected chip: generic[0m
+[0;32mI (572) spi_flash: flash io: dio[0m
+[0;33mW (576) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (588) main_task: Started on CPU0[0m
+[0;32mI (598) main_task: Calling app_main()[0m
+[0;32mI (638) wifi:wifi driver task: 3ffc0868, prio:23, stack:6656, core=0[0m
+[0;32mI (648) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (648) wifi:wifi certification version: v7.0[0m
+[0;32mI (648) wifi:config NVS flash: enabled[0m
+[0;32mI (648) wifi:config nano formating: disabled[0m
+[0;32mI (658) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (658) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (668) wifi:Init management short buffer num: 32[0m
+[0;32mI (668) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (678) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (678) wifi:Init static rx buffer num: 10[0m
+[0;32mI (678) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (688) wifi_init: rx ba win: 6[0m
+[0;32mI (688) wifi_init: accept mbox: 6[0m
+[0;32mI (688) wifi_init: tcpip mbox: 32[0m
+[0;32mI (698) wifi_init: udp mbox: 6[0m
+[0;32mI (698) wifi_init: tcp mbox: 6[0m
+[0;32mI (708) wifi_init: tcp tx win: 5760[0m
+[0;32mI (708) wifi_init: tcp rx win: 5760[0m
+[0;32mI (708) wifi_init: tcp mss: 1440[0m
+[0;32mI (718) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (718) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (728) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (808) wifi:mode : sta (24:0a:c4:5f:da:64)[0m
+[0;32mI (808) wifi:enable tsf[0m
+[0;32mI (818) wifi:new:<2,0>, old:<1,0>, ap:<255,255>, sta:<2,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (818) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (828) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (828) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (868) wifi:connected with Laurita, aid = 7, channel 2, BW20, bssid = fe:b3:bc:f8:b5:8d[0m
+[0;32mI (868) wifi:security: WPA2-PSK, phy: bgn, rssi: -54[0m
+[0;32mI (878) wifi:pm start, type: 1[0m
+
+[0;32mI (878) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (888) wifi:AP's beacon interval = 102400 us, DTIM period = 3[0m
+[0;32mI (1888) esp_netif_handlers: sta ip: 192.168.137.24, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;32mI (1888) APP: Wi-Fi conectado y con IP[0m
+[0;32mI (1888) I2C: Escaneando bus I2C...[0m
+[0;33mW (1938) I2C: Sin respuesta en 0x76[0m
+[0;33mW (1938) I2C: Sin respuesta en 0x77[0m
+[0;33mW (1938) BME680: bme68x_init addr 0x76 err=-2[0m
+[0;32mI (1938) APP: ADC calibrado OK[0m
+[0;33mW (1938) BME680: bme68x_init addr 0x77 err=-2[0m
+[0;31mE (1948) BME680: No se detectó BME680 en 0x76 ni 0x77. Revisa cableado/pull-ups/CS.[0m
+[0;32mI (1958) APP: raw=1931 mv=1698 R=9435Ω lux=80.4[0m
+[0;32mI (1968) main_task: Returned from app_main()[0m
+[0;32mI (2258) APP: raw=1947 mv=1711 R=9287Ω lux=82.0[0m
+[0;32mI (2558) APP: raw=1936 mv=1702 R=9389Ω lux=80.9[0m
+[0;32mI (2738) wifi:<ba-add>idx:0 (ifx:0, fe:b3:bc:f8:b5:8d), tid:0, ssn:11, winSize:64[0m
+[0;32mI (2858) APP: raw=1962 mv=1723 R=9153Ω lux=83.5[0m
+[0;32mI (3158) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (3338) TB_HTTP: status=200 len=0[0m
+[0;32mI (3458) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (3758) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;31mE (3948) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (3948) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (3958) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (4058) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (4358) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (4658) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (4958) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (5258) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (5558) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (5858) APP: raw=2027 mv=1775 R=8592Ω lux=90.4[0m
+[0;32mI (6158) APP: raw=1963 mv=1723 R=9153Ω lux=83.5[0m
+[0;32mI (6458) APP: raw=1875 mv=1653 R=9964Ω lux=75.1[0m
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF GIT-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Oct 15 2025 11:52:58[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (35) boot: chip revision: v1.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=285f8h (165368) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00038620 vaddr=3ff80000 size=00004h (     4) load[0m
+[0;32mI (161) esp_image: segment 2: paddr=0003862c vaddr=3ffb0000 size=03f68h ( 16232) load[0m
+[0;32mI (173) esp_image: segment 3: paddr=0003c59c vaddr=40080000 size=03a7ch ( 14972) load[0m
+[0;32mI (181) esp_image: segment 4: paddr=00040020 vaddr=400d0020 size=a7a10h (686608) map[0m
+[0;32mI (419) esp_image: segment 5: paddr=000e7a38 vaddr=40083a7c size=14dd0h ( 85456) load[0m
+[0;32mI (465) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (465) boot: Disabling RNG early entropy source...[0m
+[0;32mI (477) cpu_start: Multicore app[0m
+[0;32mI (485) cpu_start: Pro cpu start user code[0m
+[0;32mI (486) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (486) app_init: Application information:[0m
+[0;32mI (488) app_init: Project name:     app-template[0m
+[0;32mI (494) app_init: App version:      1[0m
+[0;32mI (498) app_init: Compile time:     Oct 15 2025 11:52:49[0m
+[0;32mI (504) app_init: ELF file SHA256:  dc0dfc5a2...[0m
+[0;32mI (509) app_init: ESP-IDF:          GIT-NOTFOUND[0m
+[0;32mI (515) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (519) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (524) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (529) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (537) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (542) heap_init: At 3FFB87E0 len 00027820 (158 KiB): DRAM[0m
+[0;32mI (549) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (555) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (562) heap_init: At 4009884C len 000077B4 (29 KiB): IRAM[0m
+[0;32mI (569) spi_flash: detected chip: generic[0m
+[0;32mI (572) spi_flash: flash io: dio[0m
+[0;33mW (576) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (588) main_task: Started on CPU0[0m
+[0;32mI (598) main_task: Calling app_main()[0m
+[0;32mI (638) wifi:wifi driver task: 3ffc0868, prio:23, stack:6656, core=0[0m
+[0;32mI (648) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (648) wifi:wifi certification version: v7.0[0m
+[0;32mI (648) wifi:config NVS flash: enabled[0m
+[0;32mI (648) wifi:config nano formating: disabled[0m
+[0;32mI (658) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (658) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (668) wifi:Init management short buffer num: 32[0m
+[0;32mI (668) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (678) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (678) wifi:Init static rx buffer num: 10[0m
+[0;32mI (678) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (688) wifi_init: rx ba win: 6[0m
+[0;32mI (688) wifi_init: accept mbox: 6[0m
+[0;32mI (688) wifi_init: tcpip mbox: 32[0m
+[0;32mI (698) wifi_init: udp mbox: 6[0m
+[0;32mI (698) wifi_init: tcp mbox: 6[0m
+[0;32mI (708) wifi_init: tcp tx win: 5760[0m
+[0;32mI (708) wifi_init: tcp rx win: 5760[0m
+[0;32mI (708) wifi_init: tcp mss: 1440[0m
+[0;32mI (718) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (718) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (728) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (808) wifi:mode : sta (24:0a:c4:5f:da:64)[0m
+[0;32mI (808) wifi:enable tsf[0m
+[0;32mI (818) wifi:new:<2,0>, old:<1,0>, ap:<255,255>, sta:<2,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (818) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (828) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (838) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (848) wifi:connected with Laurita, aid = 8, channel 2, BW20, bssid = fe:b3:bc:f8:b5:8d[0m
+[0;32mI (848) wifi:security: WPA2-PSK, phy: bgn, rssi: -53[0m
+[0;32mI (858) wifi:pm start, type: 1[0m
+
+[0;32mI (858) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (898) wifi:AP's beacon interval = 102400 us, DTIM period = 3[0m
+[0;32mI (1868) esp_netif_handlers: sta ip: 192.168.137.24, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;32mI (1868) APP: Wi-Fi conectado y con IP[0m
+[0;32mI (1868) I2C: Escaneando bus I2C...[0m
+[0;33mW (1908) I2C: Sin respuesta en 0x76[0m
+[0;33mW (1908) I2C: Sin respuesta en 0x77[0m
+[0;33mW (1918) BME680: bme68x_init addr 0x76 err=-2[0m
+[0;33mW (1918) BME680: bme68x_init addr 0x77 err=-2[0m
+[0;31mE (1918) BME680: No se detectó BME680 en 0x76 ni 0x77. Revisa cableado/pull-ups/CS.[0m
+[0;32mI (1918) APP: ADC calibrado OK[0m
+[0;32mI (1938) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (1948) main_task: Returned from app_main()[0m
+[0;32mI (2238) APP: raw=2556 mv=2201 R=4993Ω lux=178.1[0m
+[0;32mI (2538) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (2838) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (3138) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (3438) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (3738) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;31mE (3978) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;32mI (3978) TB_HTTP: status=200 len=0[0m
+[0;31mE (3978) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (3988) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (4008) wifi:<ba-add>idx:0 (ifx:0, fe:b3:bc:f8:b5:8d), tid:0, ssn:15, winSize:64[0m
+[0;32mI (4038) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (4338) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (4638) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (4938) APP: raw=2584 mv=2224 R=4838Ω lux=185.3[0m
+[0;32mI (5238) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (5538) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (5838) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (6138) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (6438) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (6738) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (7038) APP: raw=2547 mv=2194 R=5041Ω lux=176.0[0m
+[0;32mI (7338) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (7638) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (7938) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (8238) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (8538) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (8838) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (9138) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (9438) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (9738) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (10038) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (10338) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (10428) TB_HTTP: status=200 len=0[0m
+[0;32mI (10638) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (10938) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (11238) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+t.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=285f8h (165368) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00038620 vaddr=3ff80000 size=00004h (     4) load[0m
+[0;32mI (161) esp_image: segment 2: paddr=0003862c vaddr=3ffb0000 size=03f68h ( 16232) load[0m
+[0;32mI (173) esp_image: segment 3: paddr=0003c59c vaddr=40080000 size=03a7ch ( 14972) load[0m
+[0;32mI (181) esp_image: segment 4: paddr=00040020 vaddr=400d0020 size=a7a10h (686608) map[0m
+[0;32mI (419) esp_image: segment 5: paddr=000e7a38 vaddr=40083a7c size=14dd0h ( 85456) load[0m
+[0;32mI (465) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (465) boot: Disabling RNG early entropy source...[0m
+[0;32mI (477) cpu_start: Multicore app[0m
+[0;32mI (486) cpu_start: Pro cpu start user code[0m
+[0;32mI (486) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (486) app_init: Application information:[0m
+[0;32mI (489) app_init: Project name:     app-template[0m
+[0;32mI (494) app_init: App version:      1[0m
+[0;32mI (498) app_init: Compile time:     Oct 15 2025 11:52:49[0m
+[0;32mI (504) app_init: ELF file SHA256:  dc0dfc5a2...[0m
+[0;32mI (509) app_init: ESP-IDF:          GIT-NOTFOUND[0m
+[0;32mI (515) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (520) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (524) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (530) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (537) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (543) heap_init: At 3FFB87E0 len 00027820 (158 KiB): DRAM[0m
+[0;32mI (549) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (555) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (562) heap_init: At 4009884C len 000077B4 (29 KiB): IRAM[0m
+[0;32mI (569) spi_flash: detected chip: generic[0m
+[0;32mI (572) spi_flash: flash io: dio[0m
+[0;33mW (577) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (588) main_task: Started on CPU0[0m
+[0;32mI (598) main_task: Calling app_main()[0m
+[0;32mI (638) wifi:wifi driver task: 3ffc0868, prio:23, stack:6656, core=0[0m
+[0;32mI (648) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (648) wifi:wifi certification version: v7.0[0m
+[0;32mI (648) wifi:config NVS flash: enabled[0m
+[0;32mI (648) wifi:config nano formating: disabled[0m
+[0;32mI (658) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (658) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (668) wifi:Init management short buffer num: 32[0m
+[0;32mI (668) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (678) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (678) wifi:Init static rx buffer num: 10[0m
+[0;32mI (678) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (688) wifi_init: rx ba win: 6[0m
+[0;32mI (688) wifi_init: accept mbox: 6[0m
+[0;32mI (688) wifi_init: tcpip mbox: 32[0m
+[0;32mI (698) wifi_init: udp mbox: 6[0m
+[0;32mI (698) wifi_init: tcp mbox: 6[0m
+[0;32mI (708) wifi_init: tcp tx win: 5760[0m
+[0;32mI (708) wifi_init: tcp rx win: 5760[0m
+[0;32mI (708) wifi_init: tcp mss: 1440[0m
+[0;32mI (718) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (718) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (728) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (808) wifi:mode : sta (24:0a:c4:5f:da:64)[0m
+[0;32mI (808) wifi:enable tsf[0m
+[0;32mI (818) wifi:new:<2,0>, old:<1,0>, ap:<255,255>, sta:<2,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (818) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (828) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (828) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (858) wifi:connected with Laurita, aid = 9, channel 2, BW20, bssid = fe:b3:bc:f8:b5:8d[0m
+[0;32mI (858) wifi:security: WPA2-PSK, phy: bgn, rssi: -52[0m
+[0;32mI (858) wifi:pm start, type: 1[0m
+
+[0;32mI (858) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (958) wifi:AP's beacon interval = 102400 us, DTIM period = 3[0m
+[0;32mI (1868) esp_netif_handlers: sta ip: 192.168.137.24, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;32mI (1868) APP: Wi-Fi conectado y con IP[0m
+[0;32mI (1868) I2C: Escaneando bus I2C...[0m
+[0;32mI (1908) I2C: Dispositivo en 0x77[0m
+[0;33mW (1918) I2C: Sin respuesta en 0x76[0m
+[0;32mI (1918) I2C: BME680 en 0x77, CHIP_ID=0x61 (esperado 0x61)[0m
+[0;33mW (1918) BME680: bme68x_init addr 0x76 err=-2[0m
+[0;32mI (1918) APP: ADC calibrado OK[0m
+[0;32mI (1928) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (1938) BME680: BME680 detectado en 0x77[0m
+[0;32mI (1938) main_task: Returned from app_main()[0m
+[0;32mI (2088) BME680: T=27.71 °C RH=53.63 % P=942.82 hPa Gas=139996 Ω[0m
+[0;32mI (2238) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (2378) wifi:<ba-add>idx:0 (ifx:0, fe:b3:bc:f8:b5:8d), tid:0, ssn:8, winSize:64[0m
+[0;32mI (2538) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (2748) TB_HTTP: status=200 len=0[0m
+[0;32mI (2838) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (3138) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (3228) BME680: T=27.71 °C RH=51.74 % P=942.82 hPa Gas=1950 Ω[0m
+[0;32mI (3438) APP: raw=2512 mv=2166 R=5235Ω lux=167.9[0m
+[0;32mI (3738) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;31mE (3848) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (3848) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (3848) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (4038) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (4338) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (4368) BME680: T=27.72 °C RH=50.08 % P=942.82 hPa Gas=1439 Ω[0m
+[0;32mI (4638) APP: raw=2545 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (4938) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (5238) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (5508) BME680: T=27.71 °C RH=48.66 % P=942.81 hPa Gas=1688 Ω[0m
+[0;32mI (5538) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (5838) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (6138) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (6438) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (6648) BME680: T=27.70 °C RH=47.46 % P=942.81 hPa Gas=2078 Ω[0m
+[0;32mI (6738) APP: raw=2553 mv=2199 R=5007Ω lux=177.5[0m
+[0;32mI (7038) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (7338) APP: raw=2549 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (7638) APP: raw=2535 mv=2184 R=5110Ω lux=173.1[0m
+[0;32mI (7788) BME680: T=27.68 °C RH=46.48 % P=942.81 hPa Gas=2505 Ω[0m
+[0;32mI (7938) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (8238) APP: raw=2538 mv=2187 R=5089Ω lux=173.9[0m
+[0;32mI (8538) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (8748) TB_HTTP: status=200 len=0[0m
+[0;32mI (8838) APP: raw=2548 mv=2195 R=5034Ω lux=176.3[0m
+[0;32mI (8928) BME680: T=27.65 °C RH=45.66 % P=942.81 hPa Gas=3023 Ω[0m
+[0;32mI (9138) APP: raw=2545 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (9438) APP: raw=2549 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (9738) APP: raw=2549 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (10038) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (10068) BME680: T=27.62 °C RH=45.01 % P=942.80 hPa Gas=3484 Ω[0m
+[0;32mI (10338) APP: raw=2547 mv=2194 R=5041Ω lux=176.0[0m
+[0;32mI (10638) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (10938) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (11208) BME680: T=27.58 °C RH=44.47 % P=942.79 hPa Gas=3945 Ω[0m
+[0;32mI (11238) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (11538) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (11838) APP: raw=2547 mv=2194 R=5041Ω lux=176.0[0m
+[0;32mI (12138) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (12348) BME680: T=27.54 °C RH=44.04 % P=942.80 hPa Gas=4396 Ω[0m
+[0;32mI (12438) APP: raw=2547 mv=2194 R=5041Ω lux=176.0[0m
+[0;32mI (12738) APP: raw=2549 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (13038) APP: raw=2543 mv=2191 R=5062Ω lux=175.1[0m
+[0;32mI (13338) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (13488) BME680: T=27.50 °C RH=43.69 % P=942.80 hPa Gas=4861 Ω[0m
+[0;32mI (13638) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (13938) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (14238) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (14538) APP: raw=2553 mv=2199 R=5007Ω lux=177.5[0m
+[0;32mI (14578) TB_HTTP: status=200 len=0[0m
+[0;32mI (14628) BME680: T=27.45 °C RH=43.39 % P=942.79 hPa Gas=5331 Ω[0m
+[0;32mI (14838) APP: raw=2556 mv=2201 R=4993Ω lux=178.1[0m
+[0;32mI (15138) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (15438) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (15738) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;33mW (15758) BME680: get_data rs=-2 n=0[0m
+[0;32mI (16038) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (16338) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (16638) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (16888) BME680: T=27.41 °C RH=43.19 % P=942.78 hPa Gas=5789 Ω[0m
+[0;32mI (16938) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (17238) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (17538) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (17838) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (18018) BME680: T=27.53 °C RH=43.80 % P=942.80 hPa Gas=5974 Ω[0m
+[0;32mI (18138) APP: raw=2544 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (18438) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (18738) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (19038) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (19148) BME680: T=27.66 °C RH=45.91 % P=942.80 hPa Gas=6213 Ω[0m
+[0;32mI (19338) APP: raw=2549 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (19638) APP: raw=2547 mv=2194 R=5041Ω lux=176.0[0m
+[0;32mI (19938) APP: raw=2545 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (20238) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (20278) BME680: T=27.83 °C RH=48.90 % P=942.80 hPa Gas=6472 Ω[0m
+[0;32mI (20428) TB_HTTP: status=200 len=0[0m
+[0;32mI (20538) APP: raw=2548 mv=2195 R=5034Ω lux=176.3[0m
+[0;32mI (20838) APP: raw=2546 mv=2193 R=5048Ω lux=175.7[0m
+[0;31mE (21028) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[0;31mE (21028) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=128[0m
+[0;31mE (21038) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;32mI (21138) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (21408) BME680: T=28.01 °C RH=51.75 % P=942.81 hPa Gas=6837 Ω[0m
+[0;32mI (21438) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (21738) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (22038) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (22338) APP: raw=2547 mv=2194 R=5041Ω lux=176.0[0m
+[0;32mI (22538) BME680: T=28.19 °C RH=54.02 % P=942.81 hPa Gas=7147 Ω[0m
+[0;32mI (22638) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (22938) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (23238) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (23538) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (23668) BME680: T=28.37 °C RH=55.71 % P=942.81 hPa Gas=7514 Ω[0m
+[0;32mI (23838) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (24138) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (24438) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (24738) APP: raw=2545 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (24798) BME680: T=28.54 °C RH=57.02 % P=942.81 hPa Gas=7860 Ω[0m
+[0;32mI (25038) APP: raw=2556 mv=2201 R=4993Ω lux=178.1[0m
+[0;32mI (25338) APP: raw=2554 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (25638) APP: raw=2545 mv=2192 R=5055Ω lux=175.4[0m
+[0;32mI (25928) BME680: T=28.69 °C RH=57.98 % P=942.82 hPa Gas=8265 Ω[0m
+[0;32mI (25938) APP: raw=2557 mv=2202 R=4986Ω lux=178.4[0m
+[0;32mI (26238) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (26268) TB_HTTP: status=200 len=0[0m
+[0;32mI (26538) APP: raw=2550 mv=2196 R=5027Ω lux=176.6[0m
+[0;32mI (26838) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (27058) BME680: T=28.83 °C RH=58.71 % P=942.83 hPa Gas=8579 Ω[0m
+[0;32mI (27138) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (27438) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (27738) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (28038) APP: raw=2559 mv=2204 R=4973Ω lux=179.0[0m
+[0;32mI (28188) BME680: T=28.95 °C RH=59.22 % P=942.83 hPa Gas=8955 Ω[0m
+[0;32mI (28338) APP: raw=2551 mv=2197 R=5020Ω lux=176.9[0m
+[0;32mI (28638) APP: raw=2558 mv=2203 R=4980Ω lux=178.7[0m
+[0;32mI (28938) APP: raw=2555 mv=2200 R=5000Ω lux=177.8[0m
+[0;32mI (29238) APP: raw=2556 mv=2201 R=4993Ω lux=178.1[0m
+[0;32mI (29318) BME680: T=29.05 °C RH=59.52 % P=942.83 hPa Gas=9400 Ω[0m
+[0;32mI (29538) APP: raw=2556 mv=2201 R=4993Ω lux=178.1[0m
